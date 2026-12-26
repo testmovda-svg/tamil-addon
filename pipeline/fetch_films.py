@@ -41,9 +41,21 @@ BLOCKED = re.compile(
 
 def sparql(query: str) -> list[dict]:
     params = urllib.parse.urlencode({"query": query, "format": "json"})
-    req = urllib.request.Request(f"{SPARQL_URL}?{params}", headers=UA)
-    with urllib.request.urlopen(req, timeout=120) as r:
-        data = json.load(r)
+    url = f"{SPARQL_URL}?{params}"
+    last = None
+    for attempt in range(5):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=120) as r:
+                data = json.load(r)
+            break
+        except Exception as e:
+            last = e
+            wait = 20 * (attempt + 1)
+            print(f"  SPARQL attempt {attempt + 1} failed: {e} (retry in {wait}s)")
+            time.sleep(wait)
+    else:
+        raise last
     out = []
     for b in data["results"]["bindings"]:
         out.append({k: v["value"] for k, v in b.items()})
