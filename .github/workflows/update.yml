@@ -1,0 +1,40 @@
+name: Weekly catalog update
+
+on:
+  schedule:
+    - cron: "0 3 * * 0"   # Sundays 03:00 UTC
+  workflow_dispatch: {}    # allow manual runs from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch Tamil films from Wikidata
+        run: python pipeline/fetch_films.py
+
+      - name: Scan Wikipedia for A/S certifications
+        run: python pipeline/cert_check.py
+
+      - name: Rebuild static catalog
+        run: |
+          rm -rf manifest.json catalog meta
+          python pipeline/build_site.py .
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "no changes" && exit 0
+          git commit -m "catalog update $(date -u +%F)"
+          git push
