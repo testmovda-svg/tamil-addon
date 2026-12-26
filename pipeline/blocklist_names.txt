@@ -1,0 +1,9 @@
+# Manual blocklist - one film title per line.
+# Add any Tamil film YOU know is A/S-rated (adults only) and it will be
+# excluded from the catalog on the next rebuild.
+# Case-insensitive substring match against film name.
+#
+# Examples of the format (do NOT add unless verified):
+# Peranmai
+# Vigil
+Virumaandi
