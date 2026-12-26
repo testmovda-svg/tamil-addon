@@ -1,10 +1,12 @@
 """Fetch Tamil films (1950-today) from Wikidata SPARQL -> films.json"""
 import json
+import os
 import re
 import time
 import urllib.parse
 import urllib.request
 
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 SPARQL_URL = "https://query.wikidata.org/sparql"
 UA = {"User-Agent": "NuvioTamilAddon/1.0 (personal media addon)"}
 
@@ -103,9 +105,10 @@ def main() -> None:
 
     # dedupe by normalized name+year (remakes/alternate titles collapse)
     films.sort(key=lambda f: (f["year"], f["name"].lower()), reverse=True)
-    with open("films.json", "w", encoding="utf-8") as f:
+    out_path = os.path.join(BASE_DIR, "films.json")
+    with open(out_path, "w", encoding="utf-8") as f:
         json.dump(films, f, ensure_ascii=False, indent=1)
-    print(f"Saved {len(films)} films to films.json")
+    print(f"Saved {len(films)} films to {out_path}")
     years = [f["year"] for f in films]
     if years:
         print(f"Range: {min(years)} - {max(years)}")
