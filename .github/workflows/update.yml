@@ -25,6 +25,16 @@ jobs:
       - name: Scan Wikipedia for A/S certifications
         run: python pipeline/cert_check.py
 
+      - name: TMDB certification check (A/S filter)
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python pipeline/tmdb_cert_check.py
+
+      - name: TMDB poster fetch
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python pipeline/fetch_tmdb_posters.py
+
       - name: Rebuild static catalog
         run: |
           rm -rf manifest.json catalog meta
