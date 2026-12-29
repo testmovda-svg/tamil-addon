@@ -14,6 +14,13 @@ OUT = os.path.abspath(OUT)
 with open(os.path.join(BASE_DIR, "films.json"), encoding="utf-8") as f:
     FILMS = json.load(f)
 
+# --- radio metadata (pipeline/radios.json + pipeline/radio_logos) -----------
+RADIO_PATH = os.path.join(BASE_DIR, "radios.json")
+RADIO = None
+if os.path.exists(RADIO_PATH):
+    with open(RADIO_PATH, encoding="utf-8") as f:
+        RADIO = json.load(f)
+
 # --- safety filters -------------------------------------------------------
 # 1) Wikipedia-verified A/S certifications
 flags_path = os.path.join(BASE_DIR, "cert_flags.json")
@@ -79,19 +86,34 @@ def w(rel, obj):
 
 os.makedirs(OUT, exist_ok=True)
 
+CATALOGS = [{
+    "type": "movie",
+    "id": "tamil",
+    "name": "Tamil Movies",
+    "extra": [{"name": "skip", "isRequired": False}],
+}]
+TYPES = ["movie"]
+if RADIO:
+    TYPES.append("music")
+    for cat in RADIO.get("categories", []):
+        CATALOGS.append({
+            "type": "music",
+            "id": cat.get("file") or cat["id"],
+            "name": cat["name"],
+        })
+    desc = ("Tamil movies 1950-present + %d Tamil radio stations. "
+            "Family-safe filtered." % len(RADIO.get("stations", [])))
+else:
+    desc = "Tamil movies 1950-present. Family-safe filtered."
+
 w("manifest.json", {
     "id": "in.tamil.cinema",
-    "version": "1.0.0",
+    "version": "1.2.0",
     "name": "Tamil Cinema 1950-2026",
-    "description": "Tamil movies 1950-present. Family-safe filtered.",
+    "description": desc,
     "resources": ["catalog", "meta", "stream"],
-    "types": ["movie"],
-    "catalogs": [{
-        "type": "movie",
-        "id": "tamil",
-        "name": "Tamil Movies",
-        "extra": [{"name": "skip", "isRequired": False}],
-    }],
+    "types": TYPES,
+    "catalogs": CATALOGS,
     "behaviorHints": {"configurable": False, "configurationRequired": False},
 })
 
@@ -107,4 +129,13 @@ for f in FILMS:
     n += 1
 
 # empty stream responses are implicit (host returns 404 -> addon ignored for streams)
-print(f"Generated site/ with {n} meta files + catalog ({len(FILMS)} films)")
+
+# radio: catalogs/meta/stream/logo/m3u (only radio outputs are replaced)
+if RADIO:
+    from build_radio import build_radio
+    stats = build_radio(OUT, BASE_DIR)
+    print(f"Generated radio: {stats['stations']} stations, {stats['directories']} catalogs, "
+          f"{stats['logos']} logos, {stats['meta_files']} meta + {stats['stream_files']} stream files, M3U")
+    print("radio categories:", ", ".join(f"{k}={v}" for k, v in stats["categories"].items()))
+
+print(f"Generated site/ with {n} film meta files + catalog ({len(FILMS)} films)")
