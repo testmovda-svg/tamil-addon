@@ -599,8 +599,6 @@ https://stream.zeno.fm/fswmh6d7kfhvv
 https://stream.zeno.fm/knuruqv62d0uv
 #EXTINF:-1 tvg-id="judah-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/judah-fm.jpg" group-title="Bhakti & Devotional",Judah FM
 http://e12392.cloudrad.io:9044/stream
-#EXTINF:-1 tvg-id="kadal-osai-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/kadal-osai-fm.jpg" group-title="Tamil Radio",Kadal Osai FM
-https://streamasiahlscdn.atc-labs.com/kadalosaifm.m3u8
 #EXTINF:-1 tvg-id="kailash-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/kailash-fm.jpg" group-title="Tamil Radio",Kailash FM
 https://stream.zeno.fm/dek4zc4pvy8uv
 #EXTINF:-1 tvg-id="kalai-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/kalai-fm.jpg" group-title="Tamil Radio",Kalai FM

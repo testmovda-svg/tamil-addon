@@ -1,7 +1,7 @@
 {
  "baseUrl": "https://testmovda-svg.github.io/tamil-addon",
  "generated": "2026-12-29",
- "count": 598,
+ "count": 597,
  "categories": [
   {
    "id": "tamil_radio",
@@ -4377,22 +4377,6 @@
    "genres": [
     "Hits"
    ]
-  },
-  {
-   "slug": "kadal-osai-fm",
-   "name": "Kadal Osai FM",
-   "url": "https://streamasiahlscdn.atc-labs.com/kadalosaifm.m3u8",
-   "hls": true,
-   "content_type": "application/x-mpegurl",
-   "icy_name": "",
-   "logo": "logo/radio/kadal-osai-fm.jpg",
-   "logo_placeholder": true,
-   "logo_source": "",
-   "sources": [
-    "hdfmradio"
-   ],
-   "categories": [],
-   "genres": []
   },
   {
    "slug": "kailash-fm",
