@@ -4,6 +4,7 @@ Usage: python build_site.py [output_dir]   (default: ./site)
 """
 import json
 import os
+import re
 import sys
 import urllib.parse
 
@@ -28,7 +29,17 @@ cert_flags = {}
 if os.path.exists(flags_path):
     cert_flags = json.load(open(flags_path, encoding="utf-8"))
 
-# 2) manual name blocklist (user-maintained)
+# 2) TMDB Indian certifications (standalone A/S are adults-only; UA/U-A/U/A are not)
+tmdb_path = os.path.join(BASE_DIR, "tmdb_certs.json")
+tmdb_certs = {}
+if os.path.exists(tmdb_path):
+    tmdb_certs = json.load(open(tmdb_path, encoding="utf-8"))
+ADULT_CERT_RE = re.compile(r"(?<![A-Za-z/-])A(?![A-Za-z])|(?<![A-Za-z/-])S(?![A-Za-z])")
+
+def adult_cert(cert):
+    return bool(cert and ADULT_CERT_RE.search(cert))
+
+# 3) manual name blocklist (user-maintained)
 block_path = os.path.join(BASE_DIR, "blocklist_names.txt")
 block_names = []
 if os.path.exists(block_path):
@@ -41,7 +52,7 @@ if os.path.exists(block_path):
 SAFE = []
 blocked_cert = blocked_name = 0
 for f in FILMS:
-    if f["id"] in cert_flags:
+    if f["id"] in cert_flags or adult_cert(tmdb_certs.get(f["id"])):
         blocked_cert += 1
         continue
     if any(b in f["name"].lower() for b in block_names):

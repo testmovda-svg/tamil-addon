@@ -117,6 +117,15 @@ def main() -> None:
 
     # dedupe by normalized name+year (remakes/alternate titles collapse)
     films.sort(key=lambda f: (f["year"], f["name"].lower()), reverse=True)
+
+    # keep last-known TMDB posters even if the TMDB step is skipped/fails
+    posters_path = os.path.join(BASE_DIR, "tmdb_posters.json")
+    if os.path.exists(posters_path):
+        tmdb_posters = json.load(open(posters_path, encoding="utf-8"))
+        for f in films:
+            if f.get("imdb") in tmdb_posters:
+                f["poster"] = tmdb_posters[f["imdb"]]
+
     out_path = os.path.join(BASE_DIR, "films.json")
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(films, f, ensure_ascii=False, indent=1)

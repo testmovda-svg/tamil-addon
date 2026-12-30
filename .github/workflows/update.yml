@@ -25,12 +25,25 @@ jobs:
       - name: Scan Wikipedia for A/S certifications
         run: python pipeline/cert_check.py
 
+      - name: Check TMDB key
+        id: tmdb
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: |
+          if [ -n "$TMDB_API_KEY" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: TMDB certification check (A/S filter)
+        if: steps.tmdb.outputs.enabled == 'true'
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: python pipeline/tmdb_cert_check.py
 
       - name: TMDB poster fetch
+        if: steps.tmdb.outputs.enabled == 'true'
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: python pipeline/fetch_tmdb_posters.py
@@ -39,6 +52,18 @@ jobs:
         run: |
           rm -rf manifest.json catalog meta
           python pipeline/build_site.py .
+
+      - name: Record update heartbeat
+        run: |
+          python - <<'PY'
+          import datetime
+          import json
+          import pathlib
+          p = pathlib.Path("pipeline/last_update.json")
+          p.write_text(json.dumps({
+              "last_run_utc": datetime.datetime.now(datetime.timezone.utc).isoformat()
+          }, indent=2) + "\n", encoding="utf-8")
+          PY
 
       - name: Commit and push if changed
         run: |
