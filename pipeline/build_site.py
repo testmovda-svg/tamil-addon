@@ -65,7 +65,11 @@ print(f"safety filter: {blocked_cert} A/S-certified removed, "
       f"{blocked_name} manual-blocklist removed, {len(FILMS)} kept")
 # --------------------------------------------------------------------------
 
-SORTED = sorted(FILMS, key=lambda f: (f["year"], f["name"].lower()), reverse=True)
+def release_sort_key(f):
+    return f.get("release_date") or f"{f['year']}-12-31"
+
+SORTED = sorted(FILMS, key=lambda f: f["name"].lower())
+SORTED = sorted(SORTED, key=release_sort_key, reverse=True)
 
 
 def meta_id(f):
@@ -119,8 +123,8 @@ else:
 
 w("manifest.json", {
     "id": "in.tamil.cinema",
-    "version": "1.2.0",
-    "name": "Tamil Cinema 1950-2026",
+    "version": "1.3.0",
+    "name": "Tamil Cinema",
     "description": desc,
     "resources": ["catalog", "meta", "stream"],
     "types": TYPES,

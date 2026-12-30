@@ -15,7 +15,7 @@ SELECT ?film ?filmLabel ?inception ?image ?imdb ?description ?article WHERE {
   ?film wdt:P31/wdt:P279* wd:Q11424 .
   ?film wdt:P364 wd:Q5885 .
   ?film wdt:P577 ?inception .
-  FILTER(YEAR(?inception) >= 1950 && YEAR(?inception) <= 2026)
+  FILTER(YEAR(?inception) >= 1950 && YEAR(?inception) <= YEAR(NOW()))
   OPTIONAL { ?film wdt:P18 ?image }
   OPTIONAL { ?film wdt:P345 ?imdb }
   OPTIONAL {
@@ -81,6 +81,13 @@ def main() -> None:
         if not name or not year:
             continue
 
+        release_date = None
+        dm = re.search(r"(\d{4})-(\d{2})-(\d{2})", inception)
+        if dm:
+            ry, rm, rd = map(int, dm.groups())
+            if 1 <= rm <= 12 and 1 <= rd <= 31:
+                release_date = f"{ry:04d}-{rm:02d}-{rd:02d}"
+
         desc = row.get("description", "")
         text = f"{name} {desc}"
         if BLOCKED.search(text):
@@ -109,6 +116,7 @@ def main() -> None:
             "imdb": imdb,
             "name": name,
             "year": year,
+            "release_date": release_date,
             "poster": poster,
             "description": desc[:600],
             "article": article,
