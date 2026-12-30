@@ -123,7 +123,7 @@ else:
 
 w("manifest.json", {
     "id": "in.tamil.cinema",
-    "version": "1.3.0",
+    "version": "1.4.0",
     "name": "Tamil Cinema",
     "description": desc,
     "resources": ["catalog", "meta", "stream"],

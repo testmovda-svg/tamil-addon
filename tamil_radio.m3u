@@ -277,6 +277,8 @@ https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/master.m3u8
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio207/playlist.m3u8
 #EXTINF:-1 tvg-id="air-tuticorin" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/air-tuticorin.jpg" group-title="All India Radio",AIR Tuticorin
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/playlist.m3u8
+#EXTINF:-1 tvg-id="3d-puradsi-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/3d-puradsi-fm.jpg" group-title="Film Hits & Melodies",3D Puradsi FM
+https://psrlive3.listenon.in/fmpuradsi?station=puradsifm
 #EXTINF:-1 tvg-id="89-4-fm-uae" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/89-4-fm-uae.jpg" group-title="International & Online FM",89.4 FM UAE
 https://centova.aarenworld.com/proxy/894tamilfm/stream
 #EXTINF:-1 tvg-id="a9-radio-new-hits" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/a9-radio-new-hits.jpg" group-title="Film Hits & Melodies",A9 Radio New Hits
@@ -287,10 +289,14 @@ https://a9oldhits-a9media.radioca.st/stream
 https://cast6.asurahosting.com/proxy/aadhisivam/stream
 #EXTINF:-1 tvg-id="aadhirai-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/aadhirai-fm.jpg" group-title="Tamil Radio",Aadhirai FM
 https://stream.zeno.fm/gs7vbtkxfy8uv
+#EXTINF:-1 tvg-id="aaha-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/aaha-radio.jpg" group-title="Tamil Radio",Aaha Radio
+https://s2.radio.co/s3801784f1/listen
 #EXTINF:-1 tvg-id="aalai-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/aalai-fm.jpg" group-title="Tamil Radio",Aalai FM
 https://stream.zeno.fm/zrece1bkpuctv
 #EXTINF:-1 tvg-id="aanmeega-sudar" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/aanmeega-sudar.jpg" group-title="Bhakti & Devotional",Aanmeega Sudar
 https://stream.zeno.fm/ymkr7th4f2zuv
+#EXTINF:-1 tvg-id="aaruthal-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/aaruthal-fm.jpg" group-title="Bhakti & Devotional",Aaruthal FM
+https://centova71.instainternet.com/proxy/aaruthalfm?mp=%2Fstream
 #EXTINF:-1 tvg-id="aaviyanavar-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/aaviyanavar-fm.jpg" group-title="Tamil Radio",Aaviyanavar FM
 http://136.243.44.41:8632/stream
 #EXTINF:-1 tvg-id="abinayam-tamil-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/abinayam-tamil-fm.jpg" group-title="Tamil Radio",Abinayam Tamil FM
@@ -309,6 +315,8 @@ https://stream.zeno.fm/fna1ne4r01zuv
 https://stream.zeno.fm/9aed0zdv9qzuv
 #EXTINF:-1 tvg-id="agaram-tamil-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/agaram-tamil-radio.jpg" group-title="Tamil Radio",Agaram Tamil Radio
 https://stream.zeno.fm/ynuoddjfosluv
+#EXTINF:-1 tvg-id="ahlus-sunnah-tamil" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ahlus-sunnah-tamil.jpg" group-title="Bhakti & Devotional",Ahlus Sunnah Tamil
+https://stream.zeno.fm/ph2n04r9k5zuv
 #EXTINF:-1 tvg-id="air-coimbatore-am-999" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/air-coimbatore-am-999.jpg" group-title="All India Radio",AIR Coimbatore AM 999
 https://radio.wavespb.com/live/a6eec8ec7d6ee49d/a6eec8ec7d6ee49d.m3u8
 #EXTINF:-1 tvg-id="air-devikulam" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/air-devikulam.jpg" group-title="All India Radio",AIR Devikulam
@@ -321,6 +329,8 @@ https://air.pc.cdn.bitgravity.com/air/live/pbaudio050/playlist.m3u8
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio127/playlist.m3u8
 #EXTINF:-1 tvg-id="air-puducherry-am-1215" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/air-puducherry-am-1215.jpg" group-title="All India Radio",AIR Puducherry AM 1215
 https://air.pc.cdn.bitgravity.com/air/live/pbaudio097/playlist.m3u8
+#EXTINF:-1 tvg-id="air-tamil-live-music-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/air-tamil-live-music-radio.jpg" group-title="Film Hits & Melodies",Air Tamil Live Music Radio
+https://stream.zeno.fm/g5m1en1u9vzuv
 #EXTINF:-1 tvg-id="air-tiruchirappalli-am-936" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/air-tiruchirappalli-am-936.jpg" group-title="All India Radio",AIR Tiruchirappalli AM 936
 https://radio.wavespb.com/live/bd8f073da8cde368/bd8f073da8cde368.m3u8
 #EXTINF:-1 tvg-id="air-tirunelveli-am-1197" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/air-tirunelveli-am-1197.jpg" group-title="All India Radio",AIR Tirunelveli AM 1197
@@ -335,6 +345,8 @@ https://akkinifm-unicast2u.radioca.st/stream
 https://stream.zeno.fm/hy7x31sryhhvv
 #EXTINF:-1 tvg-id="alaikal-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/alaikal-fm.jpg" group-title="Tamil Radio",Alaikal FM
 https://centova71.instainternet.com/proxy/alaikalmedia?mp=%2Fstream
+#EXTINF:-1 tvg-id="alhilal-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/alhilal-fm.jpg" group-title="Bhakti & Devotional",Alhilal FM
+https://stream.zeno.fm/afmgcr9eny8uv
 #EXTINF:-1 tvg-id="am-rajah" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/am-rajah.jpg" group-title="Tamil Radio",AM Rajah
 https://stream.zeno.fm/ngpkkb9y338uv
 #EXTINF:-1 tvg-id="amen-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/amen-fm.jpg" group-title="Bhakti & Devotional",Amen FM
@@ -345,6 +357,8 @@ http://142.132.250.174:7188/stream2
 https://stream.zeno.fm/amp1qadecchvv
 #EXTINF:-1 tvg-id="amma-one-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/amma-one-fm.jpg" group-title="Tamil Radio",Amma One FM
 https://stream.zeno.fm/umtvk0zmyd0uv
+#EXTINF:-1 tvg-id="amma-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/amma-radio.jpg" group-title="Tamil Radio",Amma Radio
+https://stream.zeno.fm/frwgxxaecchvv
 #EXTINF:-1 tvg-id="amr-live" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/amr-live.jpg" group-title="Tamil Radio",AMR Live
 https://radio.amrlive.ca/listen/tamilfm/radio.mp3
 #EXTINF:-1 tvg-id="amudham-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/amudham-fm.jpg" group-title="Tamil Radio",Amudham FM
@@ -355,16 +369,22 @@ https://omshanti.in/amudhamazhai
 https://server.geetradio.com/listen/amuthagaanam/radio.mp3
 #EXTINF:-1 tvg-id="anandham-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/anandham-fm.jpg" group-title="Tamil Radio",Anandham FM
 https://stream.zeno.fm/hneqfaxgr2zuv
+#EXTINF:-1 tvg-id="anboli-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/anboli-fm.jpg" group-title="International & Online FM",Anboli FM
+http://tachyon.shoutca.st:8643/stream
 #EXTINF:-1 tvg-id="anbu-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/anbu-fm.jpg" group-title="Tamil Radio",Anbu FM
 https://stream.zeno.fm/c2p4f1np4bruv
 #EXTINF:-1 tvg-id="anglican-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/anglican-radio.jpg" group-title="Bhakti & Devotional",Anglican Radio
 https://stream.zeno.fm/5ybheg9sbq8uv
+#EXTINF:-1 tvg-id="anirudh-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/anirudh-radio.jpg" group-title="Film Hits & Melodies",Anirudh Radio
+https://psrlive3.listenon.in/anirud
 #EXTINF:-1 tvg-id="anjali-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/anjali-fm.jpg" group-title="Tamil Radio",Anjali FM
 https://stream.zeno.fm/5odpozahoblvv
 #EXTINF:-1 tvg-id="annai-velankanni-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/annai-velankanni-radio.jpg" group-title="Bhakti & Devotional",Annai Velankanni Radio
 https://stream.zeno.fm/uprgkb5w338uv
 #EXTINF:-1 tvg-id="anthathi-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/anthathi-fm.jpg" group-title="Tamil Radio",Anthathi FM
 https://stream.zeno.fm/u1fapvzyrzzuv
+#EXTINF:-1 tvg-id="anurata-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/anurata-fm.jpg" group-title="International & Online FM",Anurata FM
+https://stream.zeno.fm/ozta21if4wiuv
 #EXTINF:-1 tvg-id="appuchi-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/appuchi-radio.jpg" group-title="Tamil Radio",Appuchi Radio
 https://stream.zeno.fm/rs12w2pdt7zuv
 #EXTINF:-1 tvg-id="arichuvadi-spb-picks" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/arichuvadi-spb-picks.jpg" group-title="Film Hits & Melodies",Arichuvadi SPB picks
@@ -409,6 +429,8 @@ https://listen.openstream.co/3641/audio
 https://bakthiisai-unicast2u.radioca.st/stream
 #EXTINF:-1 tvg-id="barakath-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/barakath-radio.jpg" group-title="Bhakti & Devotional",Barakath Radio
 https://stream.rcs.revma.com/cy0s94xf268uv
+#EXTINF:-1 tvg-id="bathusha-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/bathusha-radio.jpg" group-title="Tamil Radio",Bathusha Radio
+http://eu10.fastcast4u.com:14550/stream
 #EXTINF:-1 tvg-id="batti-chilli" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/batti-chilli.jpg" group-title="Tamil Radio",Batti Chilli
 https://stream.zeno.fm/87fpepvvodzuv
 #EXTINF:-1 tvg-id="beats-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/beats-radio.jpg" group-title="Film Hits & Melodies",Beats Radio
@@ -433,6 +455,8 @@ https://stream.zeno.fm/ragxbzb2k1yvv
 https://cast6.asurahosting.com/proxy/cnicityfm/stream
 #EXTINF:-1 tvg-id="chillax-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/chillax-fm.jpg" group-title="Tamil Radio",Chillax FM
 https://stream.zeno.fm/nwyvqbjy7evvv
+#EXTINF:-1 tvg-id="christian-fm-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/christian-fm-radio.jpg" group-title="Bhakti & Devotional",Christian FM Radio
+https://centova71.instainternet.com/proxy/christianfm?mp=%2Fstream
 #EXTINF:-1 tvg-id="cinehint-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/cinehint-fm.jpg" group-title="Tamil Radio",CineHint FM
 https://stream.zeno.fm/mc25pb3rw38uv
 #EXTINF:-1 tvg-id="click-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/click-fm.jpg" group-title="Tamil Radio",Click FM
@@ -447,6 +471,12 @@ https://stream.zeno.fm/codxiotyvy4vv
 https://stream.zeno.fm/9wam27z1srhvv
 #EXTINF:-1 tvg-id="comedy-drama" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/comedy-drama.jpg" group-title="News, TV & Talk",Comedy Drama
 https://stream.zeno.fm/0cd9y0zs5tzuv
+#EXTINF:-1 tvg-id="comforter-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/comforter-radio.jpg" group-title="Bhakti & Devotional",Comforter Radio
+https://s4.radio.co/sd9738032b/listen
+#EXTINF:-1 tvg-id="console-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/console-fm.jpg" group-title="Tamil Radio",Console FM
+https://stream.zeno.fm/70vhq8mh8yzuv
+#EXTINF:-1 tvg-id="cotwitt-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/cotwitt-fm.jpg" group-title="Tamil Radio",Cotwitt FM
+https://stream.zeno.fm/353sr8gfay8uv
 #EXTINF:-1 tvg-id="covai-city-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/covai-city-fm.jpg" group-title="Live FM & City Radio",Covai City FM
 https://cast6.asurahosting.com/proxy/ccfm/stream
 #EXTINF:-1 tvg-id="covai-fm-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/covai-fm-radio.jpg" group-title="Live FM & City Radio",Covai Fm Radio
@@ -463,6 +493,8 @@ https://cast4.my-control-panel.com/proxy/ceylonta/stream
 https://stream.zeno.fm/bumxtovybxhuv
 #EXTINF:-1 tvg-id="cycle-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/cycle-fm.jpg" group-title="Tamil Radio",Cycle FM
 https://stream.zeno.fm/ye42yegrhy8uv
+#EXTINF:-1 tvg-id="dappa-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/dappa-radio.jpg" group-title="Tamil Radio",Dappa Radio
+https://stream.zeno.fm/3edyxbyvywzuv
 #EXTINF:-1 tvg-id="darlu-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/darlu-fm.jpg" group-title="Tamil Radio",Darlu FM
 https://stream.zeno.fm/99crf92q07zuv
 #EXTINF:-1 tvg-id="deva-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/deva-radio.jpg" group-title="Film Hits & Melodies",Deva Radio
@@ -475,6 +507,8 @@ https://stream.zeno.fm/qpc68tsccm0uv
 https://stream.zeno.fm/b741tfumhm8uv
 #EXTINF:-1 tvg-id="dhinamithran-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/dhinamithran-fm.jpg" group-title="Tamil Radio",Dhinamithran FM
 https://dmfmradio-prabak78.radioca.st/stream
+#EXTINF:-1 tvg-id="dhuruvan-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/dhuruvan-fm.jpg" group-title="Tamil Radio",Dhuruvan FM
+https://stream.zeno.fm/0f6xfygp01zuv
 #EXTINF:-1 tvg-id="dindigul-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/dindigul-radio.jpg" group-title="Live FM & City Radio",Dindigul Radio
 https://cast6.asurahosting.com/proxy/dglradio/stream
 #EXTINF:-1 tvg-id="divine-fm-india" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/divine-fm-india.jpg" group-title="Bhakti & Devotional",Divine FM India
@@ -491,30 +525,54 @@ https://streaming.radio.co/sf833cd785/listen
 https://ecrfm-prabak78.radioca.st/stream
 #EXTINF:-1 tvg-id="east-fm-102-7" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/east-fm-102-7.jpg" group-title="Tamil Radio",East FM 102.7
 https://centova.radioservers.biz/proxy/eastfmc1/stream
+#EXTINF:-1 tvg-id="eelam5-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/eelam5-radio.jpg" group-title="International & Online FM",Eelam5 Radio
+https://stream.zeno.fm/eaf6cuvcm3xtv
 #EXTINF:-1 tvg-id="eelaosai-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/eelaosai-fm.jpg" group-title="International & Online FM",Eelaosai FM
 https://stream.zeno.fm/aa01sq3p068uv
 #EXTINF:-1 tvg-id="eesan-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/eesan-radio.jpg" group-title="Bhakti & Devotional",Eesan Radio
 https://listen.openstream.co/6314/audio
+#EXTINF:-1 tvg-id="electron-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/electron-fm.jpg" group-title="Tamil Radio",Electron FM
+https://stream.zeno.fm/mu2sb5xhrc9uv
 #EXTINF:-1 tvg-id="empty-satti-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/empty-satti-fm.jpg" group-title="Tamil Radio",Empty Satti FM
 https://stream.zeno.fm/c268x7m1qzzuv
+#EXTINF:-1 tvg-id="en-isai-tamil-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/en-isai-tamil-fm.jpg" group-title="Film Hits & Melodies",En Isai Tamil FM
+https://stream.zeno.fm/qa0egnhd6a0uv
+#EXTINF:-1 tvg-id="endrum-kannadasan" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/endrum-kannadasan.jpg" group-title="Film Hits & Melodies",Endrum Kannadasan
+https://stream.zeno.fm/hzhxzhznxmzuv
+#EXTINF:-1 tvg-id="erode-7-radio-tamil" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/erode-7-radio-tamil.jpg" group-title="Live FM & City Radio",Erode 7 Radio Tamil
+https://stream.zeno.fm/fbununkduuhvv
 #EXTINF:-1 tvg-id="erode-city-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/erode-city-fm.jpg" group-title="Live FM & City Radio",Erode City FM
 https://cast6.asurahosting.com/proxy/ecityfm/stream
+#EXTINF:-1 tvg-id="eswarapattar-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/eswarapattar-radio.jpg" group-title="Bhakti & Devotional",Eswarapattar Radio
+https://stream.zeno.fm/zcwxqkspxs8uv
 #EXTINF:-1 tvg-id="etm-tamil-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/etm-tamil-radio.jpg" group-title="Tamil Radio",ETM-Tamil Radio
 https://stream.zeno.fm/2ys840qr1qzuv
 #EXTINF:-1 tvg-id="fm-city-100-1" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/fm-city-100-1.jpg" group-title="Film Hits & Melodies",FM City 100.1
 https://stream.zeno.fm/4yfsm0d8n98uv
+#EXTINF:-1 tvg-id="fm-dpi-24x7-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/fm-dpi-24x7-radio.jpg" group-title="Tamil Radio",FM DPI 24x7 Radio
+https://stream.zeno.fm/e4eat0q2sk8uv
+#EXTINF:-1 tvg-id="fmc-tamil-ministries-sermons" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/fmc-tamil-ministries-sermons.jpg" group-title="Bhakti & Devotional",FMC Tamil Ministries Sermons
+https://stream.zeno.fm/avmgrdfzb5zuv
 #EXTINF:-1 tvg-id="friends-tamil-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/friends-tamil-fm.jpg" group-title="Tamil Radio",Friends Tamil FM
 http://149.56.157.81:8487/
 #EXTINF:-1 tvg-id="geethavani-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/geethavani-fm.jpg" group-title="International & Online FM",Geethavani FM
 http://149.56.234.138:8037/
 #EXTINF:-1 tvg-id="ghana-bala-hits" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ghana-bala-hits.jpg" group-title="Film Hits & Melodies",Ghana Bala Hits
 https://stream.zeno.fm/00qus1v2yuhvv
+#EXTINF:-1 tvg-id="global-fm-92-3" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/global-fm-92-3.jpg" group-title="Bhakti & Devotional",Global FM 92.3
+https://centova71.instainternet.com/proxy/globalfm?mp=%2Fstream
+#EXTINF:-1 tvg-id="global-tamizha-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/global-tamizha-fm.jpg" group-title="Tamil Radio",Global Tamizha FM
+https://stream.zeno.fm/yepfwngfvnttv
 #EXTINF:-1 tvg-id="god-s-blessing-tamil-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/god-s-blessing-tamil-radio.jpg" group-title="Bhakti & Devotional",God's Blessing Tamil Radio
 https://free.rcast.net/9776
 #EXTINF:-1 tvg-id="golden-hits" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/golden-hits.jpg" group-title="Bhakti & Devotional",Golden Hits
 https://stream.zeno.fm/uzhp4arqa20tv
 #EXTINF:-1 tvg-id="golden-vanavil" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/golden-vanavil.jpg" group-title="Tamil Radio",Golden Vanavil
 https://s7.yesstreaming.net:8060/stream
+#EXTINF:-1 tvg-id="good-times" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/good-times.jpg" group-title="Tamil Radio",Good Times
+https://stream.zeno.fm/bongpdl8iustv
+#EXTINF:-1 tvg-id="goundamani-senthil-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/goundamani-senthil-radio.jpg" group-title="Tamil Radio",Goundamani Senthil Radio
+https://apipermission.southradios.net/play/goundamanisenthilradio
 #EXTINF:-1 tvg-id="govaalu-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/govaalu-fm.jpg" group-title="Tamil Radio",Govaalu FM
 https://stream.zeno.fm/0cfgag8r3ehvv
 #EXTINF:-1 tvg-id="gramiyam-plus" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/gramiyam-plus.jpg" group-title="Film Hits & Melodies",Gramiyam Plus
@@ -527,14 +585,28 @@ https://stream.zeno.fm/dmxzm5tzg3quv
 https://stream.zeno.fm/ob6tjg8gulptv
 #EXTINF:-1 tvg-id="healer-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/healer-radio.jpg" group-title="Bhakti & Devotional",Healer Radio
 https://c13.radioboss.fm:8552/healerradio
+#EXTINF:-1 tvg-id="hi-tamil-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/hi-tamil-fm.jpg" group-title="Tamil Radio",Hi Tamil FM
+https://stream.zeno.fm/frlippzbyotuv
 #EXTINF:-1 tvg-id="hot-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/hot-fm.jpg" group-title="Tamil Radio",Hot FM
 https://stream.zeno.fm/knf23sxrtzzuv
+#EXTINF:-1 tvg-id="hr-tamil-live" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/hr-tamil-live.jpg" group-title="Tamil Radio",HR Tamil Live
+https://stream.zeno.fm/mwhkpdpezchvv
+#EXTINF:-1 tvg-id="hrs-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/hrs-fm.jpg" group-title="Tamil Radio",HRS FM
+https://stream.zeno.fm/wzy8b5q7938uv
 #EXTINF:-1 tvg-id="i-tamil-media-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/i-tamil-media-fm.jpg" group-title="Tamil Radio",I Tamil Media FM
 https://streams.radio.co/s937ac5492/listen
 #EXTINF:-1 tvg-id="idhayam-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/idhayam-fm.jpg" group-title="Tamil Radio",Idhayam FM
 https://stream.zeno.fm/y3exmp85m5zuv
+#EXTINF:-1 tvg-id="ilakkiyam-pesuvom" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ilakkiyam-pesuvom.jpg" group-title="Tamil Radio",Ilakkiyam Pesuvom
+https://stream.zeno.fm/evqb3q6hz41uv
 #EXTINF:-1 tvg-id="ilamai-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ilamai-fm.jpg" group-title="Tamil Radio",Ilamai FM
 https://stream.zeno.fm/0e1hpuh2t9duv
+#EXTINF:-1 tvg-id="ilayamaan-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ilayamaan-radio.jpg" group-title="Film Hits & Melodies",Ilayamaan Radio
+https://psrlive3.listenon.in/ilayam?station=ilayamaanradio
+#EXTINF:-1 tvg-id="ilayaraja-lite-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ilayaraja-lite-radio.jpg" group-title="Film Hits & Melodies",Ilayaraja Lite Radio
+https://psrlive3.listenon.in/irlite
+#EXTINF:-1 tvg-id="ilayaraja-super-beats" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ilayaraja-super-beats.jpg" group-title="Film Hits & Melodies",Ilayaraja Super Beats
+https://psrlive3.listenon.in/irbeat
 #EXTINF:-1 tvg-id="ilayaraja-voice" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ilayaraja-voice.jpg" group-title="Film Hits & Melodies",IlayaRaja Voice
 https://stream.zeno.fm/qfd4vokvu3dvv
 #EXTINF:-1 tvg-id="ilc-tamil-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ilc-tamil-fm.jpg" group-title="International & Online FM",ILC Tamil FM
@@ -565,14 +637,24 @@ https://stream.zeno.fm/0mb3148khzzuv
 https://usa8.fastcast4u.com/proxy/isaimurasufm?mp=%2F1
 #EXTINF:-1 tvg-id="isaisangamam-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/isaisangamam-fm.jpg" group-title="Film Hits & Melodies",Isaisangamam FM
 https://stream.zeno.fm/kvcum3mgkzzuv
+#EXTINF:-1 tvg-id="iskcon-nagercoil-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/iskcon-nagercoil-radio.jpg" group-title="Bhakti & Devotional",ISKCON Nagercoil Radio
+https://iskconnagercoil.com/webdio
+#EXTINF:-1 tvg-id="islam-tamil-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/islam-tamil-radio.jpg" group-title="Bhakti & Devotional",Islam Tamil Radio
+https://a13.asurahosting.com/listen/islamtamil.com/radio.mp3
 #EXTINF:-1 tvg-id="islamic-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/islamic-radio.jpg" group-title="Bhakti & Devotional",Islamic Radio
 https://cast6.asurahosting.com/proxy/islamicradio/stream
+#EXTINF:-1 tvg-id="itr-tamil" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/itr-tamil.jpg" group-title="Tamil Radio",ITR Tamil
+https://radio5.pro-fhi.net/flux-hgtidrcv/stream
 #EXTINF:-1 tvg-id="itstdfw-tamil-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/itstdfw-tamil-radio.jpg" group-title="International & Online FM",ITSTDFW Tamil RADIO
 https://stream.zeno.fm/qszruulzc0qvv
+#EXTINF:-1 tvg-id="ivmedia-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ivmedia-fm.jpg" group-title="Tamil Radio",IVMedia FM
+https://stream.zeno.fm/7fq2f0upp2zuv
 #EXTINF:-1 tvg-id="iyalisai-bhakti-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/iyalisai-bhakti-radio.jpg" group-title="Bhakti & Devotional",iYaliSai Bhakti Radio
 https://radio.iyalisai.top/listen/bhakti/songs.mp3
 #EXTINF:-1 tvg-id="jaffna-hits" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/jaffna-hits.jpg" group-title="International & Online FM",Jaffna Hits
 https://radio.iyalisai.top/listen/jaffna/hits.mp3
+#EXTINF:-1 tvg-id="jaffnazone-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/jaffnazone-fm.jpg" group-title="International & Online FM",JaffnaZone FM
+https://halo.streamerr.co/listen/jztamilfm/radio.mp3
 #EXTINF:-1 tvg-id="jagan-tamil-fm-kadaladi" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/jagan-tamil-fm-kadaladi.jpg" group-title="Live FM & City Radio",Jagan Tamil FM Kadaladi
 https://stream.zeno.fm/zfhr1tp7mzzuv
 #EXTINF:-1 tvg-id="jams-tamil-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/jams-tamil-fm.jpg" group-title="International & Online FM",Jams Tamil FM
@@ -599,6 +681,14 @@ https://stream.zeno.fm/fswmh6d7kfhvv
 https://stream.zeno.fm/knuruqv62d0uv
 #EXTINF:-1 tvg-id="judah-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/judah-fm.jpg" group-title="Bhakti & Devotional",Judah FM
 http://e12392.cloudrad.io:9044/stream
+#EXTINF:-1 tvg-id="jungle-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/jungle-fm.jpg" group-title="Film Hits & Melodies",Jungle FM
+https://stream.zeno.fm/mmm3k07t01zuv
+#EXTINF:-1 tvg-id="kaadhal-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/kaadhal-fm.jpg" group-title="Film Hits & Melodies",Kaadhal FM
+https://stream.zeno.fm/sc3uzmkd0xhvv
+#EXTINF:-1 tvg-id="kaathoram-live" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/kaathoram-live.jpg" group-title="Tamil Radio",Kaathoram Live
+https://c30.radioboss.fm:18560/stream
+#EXTINF:-1 tvg-id="kadhal-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/kadhal-radio.jpg" group-title="Film Hits & Melodies",Kadhal Radio
+https://apipermission.southradios.net/play/kadhalradio
 #EXTINF:-1 tvg-id="kailash-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/kailash-fm.jpg" group-title="Tamil Radio",Kailash FM
 https://stream.zeno.fm/dek4zc4pvy8uv
 #EXTINF:-1 tvg-id="kalai-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/kalai-fm.jpg" group-title="Tamil Radio",Kalai FM
@@ -607,12 +697,16 @@ https://stream.zeno.fm/2vghnwshsqzuv
 https://stream.zeno.fm/cvmsrbrf0vpuv
 #EXTINF:-1 tvg-id="kalappai-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/kalappai-radio.jpg" group-title="Bhakti & Devotional",Kalappai Radio
 https://stream.zeno.fm/bfx69n8avuhvv
+#EXTINF:-1 tvg-id="kanal-music" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/kanal-music.jpg" group-title="Film Hits & Melodies",Kanal Music
+https://stream.zeno.fm/yy5bpv2vk2zuv
 #EXTINF:-1 tvg-id="kandhakapookkal-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/kandhakapookkal-radio.jpg" group-title="Bhakti & Devotional",Kandhakapookkal Radio
 https://stream.zeno.fm/050irbonp6auv
 #EXTINF:-1 tvg-id="kathiravan-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/kathiravan-fm.jpg" group-title="Tamil Radio",Kathiravan FM
 https://kathiravanfm-prabak78.radioca.st/stream
 #EXTINF:-1 tvg-id="kattukottai-isai-saral-panbalai" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/kattukottai-isai-saral-panbalai.jpg" group-title="Film Hits & Melodies",Kattukottai Isai Saral Panbalai
 https://stream.zeno.fm/krzdde5yurhvv
+#EXTINF:-1 tvg-id="kavin-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/kavin-fm.jpg" group-title="Tamil Radio",Kavin FM
+https://stream.zeno.fm/28pezsqn5a0uv
 #EXTINF:-1 tvg-id="keeri-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/keeri-fm.jpg" group-title="International & Online FM",Keeri FM
 https://stream.zeno.fm/px6ctat2hc9uv
 #EXTINF:-1 tvg-id="keiyona-fm-tamil" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/keiyona-fm-tamil.jpg" group-title="Tamil Radio",Keiyona FM Tamil
@@ -633,6 +727,8 @@ https://cast6.asurahosting.com/proxy/kodaiaruvifm/stream
 http://192.99.17.12:4680/stream
 #EXTINF:-1 tvg-id="kodaicity-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/kodaicity-fm.jpg" group-title="Live FM & City Radio",Kodaicity FM
 https://listen.openstream.co/6812/audio
+#EXTINF:-1 tvg-id="kovai-thendral" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/kovai-thendral.jpg" group-title="Live FM & City Radio",Kovai Thendral
+https://stream.zeno.fm/gqs4qui6aq8vv
 #EXTINF:-1 tvg-id="krishna-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/krishna-fm.jpg" group-title="Bhakti & Devotional",Krishna FM
 https://stream.zeno.fm/gdpufetpuy8uv
 #EXTINF:-1 tvg-id="ks-chitra-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ks-chitra-radio.jpg" group-title="Tamil Radio",KS Chitra Radio
@@ -655,6 +751,8 @@ https://kuvalai.com/radio/radio.mp3
 https://cast6.asurahosting.com/proxy/kuwaittamilfm/stream
 #EXTINF:-1 tvg-id="la-la-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/la-la-fm.jpg" group-title="Tamil Radio",La La FM
 https://stream.zeno.fm/nt8tqwudy4zuv
+#EXTINF:-1 tvg-id="lakshaya-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/lakshaya-fm.jpg" group-title="Tamil Radio",Lakshaya FM
+https://stream.zeno.fm/wza0qdtd2wzuv
 #EXTINF:-1 tvg-id="lbc-tamil-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/lbc-tamil-radio.jpg" group-title="Tamil Radio",LBC Tamil Radio
 https://stream.zeno.fm/chtp0cche12vv
 #EXTINF:-1 tvg-id="life-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/life-fm.jpg" group-title="Live FM & City Radio",Life FM
@@ -665,6 +763,8 @@ https://s10.citrus3.com:8222/stream
 https://stream.zeno.fm/uhgvxy3yr2nuv
 #EXTINF:-1 tvg-id="loveda-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/loveda-fm.jpg" group-title="Tamil Radio",LoveDa FM
 https://stream.zeno.fm/nmdrk7ah7yzuv
+#EXTINF:-1 tvg-id="luminous-radio-tamil" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/luminous-radio-tamil.jpg" group-title="Bhakti & Devotional",Luminous Radio Tamil
+https://patmos.cdnstream.com/proxy/luminousradiotamil?mp=%2Fstream
 #EXTINF:-1 tvg-id="madhafm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/madhafm.jpg" group-title="Bhakti & Devotional",MadhaFM
 https://madhafm.out.airtime.pro:8000/madhafm_a
 #EXTINF:-1 tvg-id="madhuram-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/madhuram-radio.jpg" group-title="Live FM & City Radio",Madhuram Radio
@@ -677,6 +777,10 @@ https://magizhfm-prabak78.radioca.st/stream
 https://usa15.fastcast4u.com/proxy/magizhchifm?mp=%2F1
 #EXTINF:-1 tvg-id="magizhini-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/magizhini-fm.jpg" group-title="Live FM & City Radio",Magizhini FM
 https://stream.zeno.fm/dq6fnw0c4vuuv
+#EXTINF:-1 tvg-id="maha-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/maha-fm.jpg" group-title="Tamil Radio",Maha FM
+https://server1.mahamediacast.com/proxy/mahafm/stream
+#EXTINF:-1 tvg-id="maippanin-kural-tamil-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/maippanin-kural-tamil-radio.jpg" group-title="Tamil Radio",Maippanin Kural Tamil Radio
+https://stream.zeno.fm/y4tx3zpx34zuv
 #EXTINF:-1 tvg-id="makkal-thilagam-mgr" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/makkal-thilagam-mgr.jpg" group-title="Film Hits & Melodies",Makkal Thilagam MGR
 https://stream.zeno.fm/qqeac1w55qzuv
 #EXTINF:-1 tvg-id="mala80-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/mala80-fm.jpg" group-title="Tamil Radio",Mala80 FM
@@ -703,10 +807,14 @@ https://stream.zeno.fm/90n9qb1pn2zuv
 https://stream.zeno.fm/7dn7uu21r98uv
 #EXTINF:-1 tvg-id="maurutam-nelli-89-6" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/maurutam-nelli-89-6.jpg" group-title="Tamil Radio",Maurutam Nelli 89.6
 https://mntv.livebox.co.in/radio/8010/radio.mp3
+#EXTINF:-1 tvg-id="mayuram-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/mayuram-fm.jpg" group-title="Tamil Radio",Mayuram FM
+https://stream.zeno.fm/5qejgthnmdquv
 #EXTINF:-1 tvg-id="mazhai-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/mazhai-fm.jpg" group-title="Tamil Radio",Mazhai FM
 https://stream.zeno.fm/yu4c9ms3h2zuv
 #EXTINF:-1 tvg-id="mazhalai-tamil-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/mazhalai-tamil-radio.jpg" group-title="Tamil Radio",Mazhalai Tamil Radio
 https://stream.zeno.fm/cwghaqopjuuuv
+#EXTINF:-1 tvg-id="mazhamegham-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/mazhamegham-radio.jpg" group-title="Tamil Radio",Mazhamegham Radio
+https://stream.zeno.fm/0fknp2guty8uv
 #EXTINF:-1 tvg-id="mb-music" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/mb-music.jpg" group-title="Film Hits & Melodies",MB Music
 https://stream.zeno.fm/ex6ni5dqi27tv
 #EXTINF:-1 tvg-id="mdp-tamil" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/mdp-tamil.jpg" group-title="Tamil Radio",MDP Tamil
@@ -731,6 +839,8 @@ https://server1.mahamediacast.com/proxy/mitrafm/stream
 https://stream.zeno.fm/e7yqb8fe84zuv
 #EXTINF:-1 tvg-id="mk-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/mk-radio.jpg" group-title="Tamil Radio",MK Radio
 https://stream.zeno.fm/2zvdutt68f8uv
+#EXTINF:-1 tvg-id="mmi-catholic-media" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/mmi-catholic-media.jpg" group-title="Bhakti & Devotional",MMI Catholic Media
+https://165.22.217.209:8010/radio.mp3
 #EXTINF:-1 tvg-id="mmk-radio-tamil" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/mmk-radio-tamil.jpg" group-title="Tamil Radio",MMK Radio - Tamil
 https://stream.zeno.fm/cxt9m581c48uv
 #EXTINF:-1 tvg-id="mohan-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/mohan-radio.jpg" group-title="Tamil Radio",Mohan Radio
@@ -749,8 +859,14 @@ https://stream.zeno.fm/yc79s7sh3zhvv
 https://stream.zeno.fm/849qrbektczuv
 #EXTINF:-1 tvg-id="mukil-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/mukil-fm.jpg" group-title="Tamil Radio",Mukil FM
 https://stream.zeno.fm/phv06yfkwzzuv
+#EXTINF:-1 tvg-id="mullai-tamil-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/mullai-tamil-fm.jpg" group-title="Tamil Radio",Mullai Tamil FM
+https://stream.zeno.fm/dw36ea4n208uv
 #EXTINF:-1 tvg-id="murugan-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/murugan-fm.jpg" group-title="Bhakti & Devotional",Murugan FM
 https://stream.zeno.fm/wc7p0yct5yzuv
+#EXTINF:-1 tvg-id="mvkm-sivagiri" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/mvkm-sivagiri.jpg" group-title="Tamil Radio",MVKM Sivagiri
+https://stream.zeno.fm/6y2c2ewnva0uv
+#EXTINF:-1 tvg-id="my-choice-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/my-choice-radio.jpg" group-title="Bhakti & Devotional",My Choice Radio
+https://stream.zeno.fm/qwtez3rx5puuv
 #EXTINF:-1 tvg-id="na-muthukumar-hits" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/na-muthukumar-hits.jpg" group-title="Film Hits & Melodies",Na Muthukumar Hits
 https://stream.zeno.fm/v7d1g1hvfy8uv
 #EXTINF:-1 tvg-id="naan-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/naan-fm.jpg" group-title="Tamil Radio",NAAN FM
@@ -769,6 +885,8 @@ http://198.178.123.8:10526/stream
 https://nammacuddalorefm-prabak78.radioca.st/stream
 #EXTINF:-1 tvg-id="namma-tirupur-fm-88-8" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/namma-tirupur-fm-88-8.jpg" group-title="Live FM & City Radio",Namma tirupur fm 88.8
 https://airmedia3-prabak78.radioca.st/stream
+#EXTINF:-1 tvg-id="nammal-mudiyum-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/nammal-mudiyum-fm.jpg" group-title="Tamil Radio",Nammal Mudiyum FM
+https://stream.zeno.fm/3772da9syhhvv
 #EXTINF:-1 tvg-id="nammathamizhfm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/nammathamizhfm.jpg" group-title="Tamil Radio",NammaThamizhFM
 https://fpsnew2.listen2myradio.com:2199/listen.php?ip=212.84.160.3&port=10440&type=s2&mount=1
 #EXTINF:-1 tvg-id="nanban-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/nanban-fm.jpg" group-title="Tamil Radio",Nanban FM
@@ -785,20 +903,34 @@ https://stream.zeno.fm/t7wmtudgthruv
 https://usa9.fastcast4u.com/proxy/nesaganam?mp=%2F1
 #EXTINF:-1 tvg-id="netra-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/netra-radio.jpg" group-title="Tamil Radio",Netra Radio
 https://stream.zeno.fm/e7fn956qc18uv
+#EXTINF:-1 tvg-id="newsnow-tamil-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/newsnow-tamil-radio.jpg" group-title="News, TV & Talk",Newsnow Tamil Radio
+https://stream.zeno.fm/ru5c8qobcvduv
 #EXTINF:-1 tvg-id="next-gen-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/next-gen-fm.jpg" group-title="Tamil Radio",Next Gen FM
 https://stream.zeno.fm/mzssn7apefhvv
+#EXTINF:-1 tvg-id="nikalvumedai-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/nikalvumedai-fm.jpg" group-title="Tamil Radio",Nikalvumedai FM
+https://stream.zeno.fm/3ktt3e8dazzuv
 #EXTINF:-1 tvg-id="nila-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/nila-fm.jpg" group-title="International & Online FM",Nila FM
 https://stream.zeno.fm/wg90pyzcrchvv
 #EXTINF:-1 tvg-id="nilacharal-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/nilacharal-radio.jpg" group-title="Tamil Radio",Nilacharal Radio
 https://usa3.fastcast4u.com/proxy/nilaradio7/stream
+#EXTINF:-1 tvg-id="nilavai-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/nilavai-fm.jpg" group-title="Tamil Radio",Nilavai FM
+https://stream.zeno.fm/wxyq2rfdd2zuv
+#EXTINF:-1 tvg-id="nilgiris-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/nilgiris-radio.jpg" group-title="Tamil Radio",Nilgiris Radio
+https://stream.zeno.fm/85f15d8m738uv
+#EXTINF:-1 tvg-id="nisath-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/nisath-fm.jpg" group-title="Bhakti & Devotional",Nisath FM
+https://stream.zeno.fm/r3hx9m1kcd0uv
 #EXTINF:-1 tvg-id="nj-sunrise-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/nj-sunrise-radio.jpg" group-title="International & Online FM",Nj Sunrise Radio
 https://njsunrise.out.airtime.pro/njsunrise_a
 #EXTINF:-1 tvg-id="nonstopmedia-fm-tamil" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/nonstopmedia-fm-tamil.jpg" group-title="Film Hits & Melodies",Nonstopmedia Fm Tamil
 https://stream.zeno.fm/6ffymxyw4rhvv
+#EXTINF:-1 tvg-id="nothing-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/nothing-fm.jpg" group-title="Tamil Radio",Nothing FM
+https://stream.zeno.fm/vqyxvv6hzaouv
 #EXTINF:-1 tvg-id="noyyal-fm-covai" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/noyyal-fm-covai.jpg" group-title="Live FM & City Radio",Noyyal FM Covai
 http://perseverance.shoutca.st:8482/
 #EXTINF:-1 tvg-id="nsk-and-pattukottai-hits" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/nsk-and-pattukottai-hits.jpg" group-title="Film Hits & Melodies",NSK and Pattukottai hits
 https://stream.zeno.fm/gh79afrk3uhvv
+#EXTINF:-1 tvg-id="nsv-radio-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/nsv-radio-fm.jpg" group-title="Bhakti & Devotional",NSV Radio FM
+https://stream.zeno.fm/uvdwvdeltiiuv
 #EXTINF:-1 tvg-id="ntr-live" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ntr-live.jpg" group-title="Tamil Radio",NTR Live
 https://radio.amrlive.ca/listen/ntr/radio.mp3
 #EXTINF:-1 tvg-id="num-tamil-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/num-tamil-radio.jpg" group-title="Tamil Radio",Num Tamil Radio
@@ -809,14 +941,26 @@ https://stream.zeno.fm/6n3s2gfguqruv
 https://stream.zeno.fm/1gwks8nf7tzuv
 #EXTINF:-1 tvg-id="oli-saaral-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/oli-saaral-fm.jpg" group-title="Tamil Radio",Oli Saaral FM
 https://cast6.asurahosting.com/proxy/olisaaral/stream
+#EXTINF:-1 tvg-id="oli-web-vanoli" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/oli-web-vanoli.jpg" group-title="Tamil Radio",OLI Web Vanoli
+https://stream.zeno.fm/bt75frva2k0uv
 #EXTINF:-1 tvg-id="om-sakthi-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/om-sakthi-fm.jpg" group-title="Bhakti & Devotional",Om Sakthi FM
 https://cast6.asurahosting.com/proxy/omsakthifm/stream
 #EXTINF:-1 tvg-id="oodagan-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/oodagan-fm.jpg" group-title="Tamil Radio",Oodagan FM
 https://stream.zeno.fm/a1n845v4wv8uv
+#EXTINF:-1 tvg-id="oosai-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/oosai-fm.jpg" group-title="Tamil Radio",Oosai FM
+https://stream.zeno.fm/d3a7fkycbxhvv
 #EXTINF:-1 tvg-id="osai-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/osai-fm.jpg" group-title="Tamil Radio",Osai FM
 https://stream.rcs.revma.com/0bprm5vbv4uvv
 #EXTINF:-1 tvg-id="paaddu-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/paaddu-fm.jpg" group-title="Film Hits & Melodies",Paaddu FM
 https://sugu.radioca.st/stream
+#EXTINF:-1 tvg-id="pakka-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/pakka-fm.jpg" group-title="Tamil Radio",Pakka FM
+https://stream.zeno.fm/ef4p4hkfkg0uv
+#EXTINF:-1 tvg-id="palaiya-paadal-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/palaiya-paadal-radio.jpg" group-title="Film Hits & Melodies",Palaiya Paadal Radio
+https://apipermission.southradios.net/play/palaiyapaadalradio
+#EXTINF:-1 tvg-id="parani-gee-radio-ch1" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/parani-gee-radio-ch1.jpg" group-title="International & Online FM",Parani Gee Radio CH1
+https://stream.zeno.fm/18wvhnvmd18uv
+#EXTINF:-1 tvg-id="parani-gee-radio-ch2" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/parani-gee-radio-ch2.jpg" group-title="International & Online FM",Parani Gee Radio CH2
+https://stream.zeno.fm/a5eyvy7bf18uv
 #EXTINF:-1 tvg-id="pasanga-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/pasanga-fm.jpg" group-title="Tamil Radio",Pasanga FM
 http://s7.voscast.com:10864/
 #EXTINF:-1 tvg-id="pasumai-fm-90-4" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/pasumai-fm-90-4.jpg" group-title="Tamil Radio",Pasumai FM 90.4
@@ -827,14 +971,22 @@ https://stream.zeno.fm/p831r1j0z4cvv
 https://stream.zeno.fm/pnm01fe9938uv
 #EXTINF:-1 tvg-id="pirai-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/pirai-fm.jpg" group-title="Tamil Radio",Pirai FM
 http://220.247.234.207:8000/piraistream
+#EXTINF:-1 tvg-id="pj-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/pj-radio.jpg" group-title="Bhakti & Devotional",PJ Radio
+https://stream.zeno.fm/g8r09n9pnchvv
 #EXTINF:-1 tvg-id="pm-media-online-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/pm-media-online-radio.jpg" group-title="Tamil Radio",PM Media Online Radio
 https://stream.zeno.fm/7z1hcxwzcg0uv
 #EXTINF:-1 tvg-id="pollachi-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/pollachi-fm.jpg" group-title="Live FM & City Radio",Pollachi FM
 https://stream.zeno.fm/f29eh57d3qzuv
 #EXTINF:-1 tvg-id="pothikai-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/pothikai-fm.jpg" group-title="International & Online FM",Pothikai Fm
 https://pothikaifm-unicast2u.radioca.st/stream.mp3
+#EXTINF:-1 tvg-id="pottuvil-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/pottuvil-fm.jpg" group-title="International & Online FM",Pottuvil FM
+https://stream.zeno.fm/bnq2q7pn1wzuv
+#EXTINF:-1 tvg-id="pottuvil-today" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/pottuvil-today.jpg" group-title="International & Online FM",Pottuvil Today
+https://stream.zeno.fm/t4repqqzxwzuv
 #EXTINF:-1 tvg-id="pozhil-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/pozhil-fm.jpg" group-title="Tamil Radio",Pozhil FM
 https://stream.zeno.fm/ssnf4ya44d0uv
+#EXTINF:-1 tvg-id="pudhugai-fm-91-2" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/pudhugai-fm-91-2.jpg" group-title="Live FM & City Radio",Pudhugai FM 91.2
+https://cast3.asurahosting.com/proxy/pudhugai/stream
 #EXTINF:-1 tvg-id="pulikalinkural-hd-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/pulikalinkural-hd-fm.jpg" group-title="Tamil Radio",Pulikalinkural HD FM
 https://stream.zeno.fm/1te6w52wp68uv
 #EXTINF:-1 tvg-id="pulmoddai-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/pulmoddai-radio.jpg" group-title="International & Online FM",Pulmoddai Radio
@@ -843,14 +995,30 @@ https://stream.zeno.fm/snz2vta2kg8uv
 https://stream.zeno.fm/q41zyb13bzzuv
 #EXTINF:-1 tvg-id="punnagai-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/punnagai-radio.jpg" group-title="Tamil Radio",Punnagai Radio
 https://stream.punnagaivaanoli.com/live
+#EXTINF:-1 tvg-id="puthu-paadal-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/puthu-paadal-radio.jpg" group-title="Film Hits & Melodies",Puthu Paadal Radio
+https://psrlive3.listenon.in/newh
+#EXTINF:-1 tvg-id="qfm-95-3-tamil" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/qfm-95-3-tamil.jpg" group-title="International & Online FM",QFM 95.3 Tamil
+https://stream.qfmradio.qa/qfm953
+#EXTINF:-1 tvg-id="radio-asia-tamil" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/radio-asia-tamil.jpg" group-title="Tamil Radio",Radio Asia Tamil
+https://stream.zeno.fm/vmta0cev5mzuv
+#EXTINF:-1 tvg-id="radio-b3" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/radio-b3.jpg" group-title="Tamil Radio",Radio B3
+https://stream.zeno.fm/rfg9e5mxdzzuv
+#EXTINF:-1 tvg-id="radio-beat-tamil-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/radio-beat-tamil-fm.jpg" group-title="Film Hits & Melodies",Radio Beat Tamil FM
+https://listen.openstream.co/3372/audio
+#EXTINF:-1 tvg-id="radio-blacksheep" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/radio-blacksheep.jpg" group-title="Tamil Radio",Radio Blacksheep
+https://stream.zeno.fm/v0zd6xmpgkovv
 #EXTINF:-1 tvg-id="radio-gilli" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/radio-gilli.jpg" group-title="Tamil Radio",Radio Gilli
 https://stream1.rcast.net/73058
 #EXTINF:-1 tvg-id="radio-heaven" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/radio-heaven.jpg" group-title="Tamil Radio",Radio Heaven
 http://136.243.44.41:8684/stream
+#EXTINF:-1 tvg-id="radio-infinity" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/radio-infinity.jpg" group-title="Tamil Radio",Radio Infinity
+https://stream.zeno.fm/7884hkrndg8uv
 #EXTINF:-1 tvg-id="radio-jk" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/radio-jk.jpg" group-title="Tamil Radio",Radio JK
 https://stream.zeno.fm/s6ngkh2t5yzuv
 #EXTINF:-1 tvg-id="radio-jn" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/radio-jn.jpg" group-title="Tamil Radio",Radio JN
 https://stream.zeno.fm/0wck59rarchvv
+#EXTINF:-1 tvg-id="radio-karan-tamil" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/radio-karan-tamil.jpg" group-title="Tamil Radio",Radio Karan Tamil
+https://stream.zeno.fm/xx7qtd1z1zouv
 #EXTINF:-1 tvg-id="radio-knit-city" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/radio-knit-city.jpg" group-title="Tamil Radio",Radio Knit City
 https://stream.zeno.fm/vg8my0nwtxhvv
 #EXTINF:-1 tvg-id="radio-lime" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/radio-lime.jpg" group-title="Tamil Radio",Radio Lime
@@ -867,6 +1035,10 @@ https://stream.zeno.fm/qlmmx3hexjpvv
 https://s20.myradiostream.com:9004/listen.mp3
 #EXTINF:-1 tvg-id="radio-tamizha-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/radio-tamizha-fm.jpg" group-title="Tamil Radio",Radio Tamizha FM
 https://ec5.yesstreaming.net:1065/stream
+#EXTINF:-1 tvg-id="radio-thamilesai" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/radio-thamilesai.jpg" group-title="Tamil Radio",Radio Thamilesai
+https://a4.asurahosting.com:7720/radio.mp3
+#EXTINF:-1 tvg-id="radio-thowheed-ntf" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/radio-thowheed-ntf.jpg" group-title="Bhakti & Devotional",Radio Thowheed NTF
+https://stream.zeno.fm/zr4sevmcdchvv
 #EXTINF:-1 tvg-id="radio-vaanam" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/radio-vaanam.jpg" group-title="Tamil Radio",Radio Vaanam
 https://fra-ranger01.dedicateware.com:8008/stream
 #EXTINF:-1 tvg-id="radio-vaticana" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/radio-vaticana.jpg" group-title="Tamil Radio",Radio Vaticana
@@ -885,20 +1057,32 @@ https://server1.mahamediacast.com/proxy/rajaifm/stream
 https://stream.zeno.fm/g20bs7hu0uhvv
 #EXTINF:-1 tvg-id="ramg-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ramg-fm.jpg" group-title="Tamil Radio",Ramg FM
 https://stream.zeno.fm/dypbn4pqyc9uv
+#EXTINF:-1 tvg-id="ramnad-sonthapanthankal" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ramnad-sonthapanthankal.jpg" group-title="Tamil Radio",Ramnad Sonthapanthankal
+https://stream.zeno.fm/6nwdybwknkhvv
 #EXTINF:-1 tvg-id="ranipet-city-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ranipet-city-fm.jpg" group-title="Live FM & City Radio",Ranipet City FM
 https://stream.zeno.fm/nrxwgegfjhnvv
+#EXTINF:-1 tvg-id="rasa-fm-tamil" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/rasa-fm-tamil.jpg" group-title="Film Hits & Melodies",Rasa FM Tamil
+https://sonic01.instainternet.com/8084/stream
 #EXTINF:-1 tvg-id="ravana-dhesiyam" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ravana-dhesiyam.jpg" group-title="Tamil Radio",Ravana Dhesiyam
 https://stream.zeno.fm/1sryrwqae2zuv
+#EXTINF:-1 tvg-id="ravanaa4u-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ravanaa4u-fm.jpg" group-title="Bhakti & Devotional",Ravanaa4u FM
+https://stream.zeno.fm/2p9z9t5b408uv
 #EXTINF:-1 tvg-id="rg-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/rg-radio.jpg" group-title="Tamil Radio",RG Radio
 https://cast6.asurahosting.com/proxy/rgradio/stream
+#EXTINF:-1 tvg-id="rizcha-tamil-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/rizcha-tamil-fm.jpg" group-title="Tamil Radio",Rizcha Tamil FM
+https://stream.zeno.fm/wyvapbgiovxvv
 #EXTINF:-1 tvg-id="rj-tamil-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/rj-tamil-fm.jpg" group-title="Tamil Radio",Rj Tamil FM
 https://cast6.asurahosting.com/proxy/rjtamil/stream
 #EXTINF:-1 tvg-id="rocker-radio-tamil" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/rocker-radio-tamil.jpg" group-title="Film Hits & Melodies",Rocker Radio Tamil
 https://stream.zeno.fm/a4ehrccrzc9uv
+#EXTINF:-1 tvg-id="rocker-radio-tamil-2k" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/rocker-radio-tamil-2k.jpg" group-title="Film Hits & Melodies",Rocker Radio Tamil 2K
+https://stream.zeno.fm/18fpk54rxhhvv
 #EXTINF:-1 tvg-id="rocker-radio-tamil-gold" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/rocker-radio-tamil-gold.jpg" group-title="Film Hits & Melodies",Rocker Radio Tamil Gold
 https://stream.zeno.fm/vqsk7v2kunhvv
 #EXTINF:-1 tvg-id="rocker-radio-tamil-gold-70s-90s" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/rocker-radio-tamil-gold-70s-90s.jpg" group-title="Film Hits & Melodies",Rocker Radio Tamil Gold 70s 90s
 https://stream.zeno.fm/sr40tbbq2nhvv
+#EXTINF:-1 tvg-id="rocker-radio-tamil-gold-90s" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/rocker-radio-tamil-gold-90s.jpg" group-title="Film Hits & Melodies",Rocker Radio Tamil Gold 90s
+https://stream.zeno.fm/9dqp8hbrcphvv
 #EXTINF:-1 tvg-id="rockfort-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/rockfort-radio.jpg" group-title="Tamil Radio",Rockfort Radio
 https://cast6.asurahosting.com/proxy/rockfortradio/stream
 #EXTINF:-1 tvg-id="rocky-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/rocky-fm.jpg" group-title="Tamil Radio",Rocky FM
@@ -923,10 +1107,18 @@ https://cast6.asurahosting.com/proxy/sairadio/stream
 https://centova71.instainternet.com/proxy/sangamum?mp=%2Fstream
 #EXTINF:-1 tvg-id="sanganatha-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/sanganatha-fm.jpg" group-title="Bhakti & Devotional",Sanganatha FM
 http://136.243.44.41:8494/stream
+#EXTINF:-1 tvg-id="sannithi-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/sannithi-radio.jpg" group-title="International & Online FM",Sannithi Radio
+https://c44.radioboss.fm:8144/stream
+#EXTINF:-1 tvg-id="sanvi-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/sanvi-fm.jpg" group-title="Tamil Radio",Sanvi FM
+https://stream.zeno.fm/d0y1bcgan48uv
+#EXTINF:-1 tvg-id="saranagathi" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/saranagathi.jpg" group-title="Bhakti & Devotional",Saranagathi
+https://stream.zeno.fm/hfe3d9f93c9uv
 #EXTINF:-1 tvg-id="sathmi-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/sathmi-fm.jpg" group-title="Tamil Radio",Sathmi FM
 https://stream.zeno.fm/8qwmnmpq6nftv
 #EXTINF:-1 tvg-id="satish-radio-tamil" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/satish-radio-tamil.jpg" group-title="Tamil Radio",Satish Radio Tamil
 https://stream.zeno.fm/5yyc6k9dxy8uv
+#EXTINF:-1 tvg-id="saudhi-tamil-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/saudhi-tamil-fm.jpg" group-title="Tamil Radio",Saudhi Tamil FM
+https://stream.zeno.fm/154ahr4rts0tv
 #EXTINF:-1 tvg-id="selam-super-kids-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/selam-super-kids-fm.jpg" group-title="Tamil Radio",Selam Super kids FM
 https://stream.zeno.fm/km3phk34uwzuv
 #EXTINF:-1 tvg-id="semmay-thamizh-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/semmay-thamizh-radio.jpg" group-title="Tamil Radio",Semmay Thamizh Radio
@@ -937,12 +1129,20 @@ https://stream.zeno.fm/2fhh49f3zf8uv
 https://stream.zeno.fm/tmgktm50dzzuv
 #EXTINF:-1 tvg-id="sfm-tamil-songs" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/sfm-tamil-songs.jpg" group-title="Film Hits & Melodies",SFM Tamil Songs
 https://stream.zeno.fm/qy0rxpbh7yzuv
+#EXTINF:-1 tvg-id="shalom-beats-tamil-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/shalom-beats-tamil-radio.jpg" group-title="Bhakti & Devotional",Shalom Beats Tamil Radio
+http://rd.shalombeatsradio.com:6090/stream
+#EXTINF:-1 tvg-id="shalom-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/shalom-fm.jpg" group-title="Bhakti & Devotional",Shalom FM
+https://stream.zeno.fm/n05wczyf7f0uv
+#EXTINF:-1 tvg-id="shalom-radio-tamil" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/shalom-radio-tamil.jpg" group-title="Bhakti & Devotional",Shalom Radio Tamil
+https://stream.zeno.fm/0n4z0ta4v7zuv
 #EXTINF:-1 tvg-id="sharmitha-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/sharmitha-fm.jpg" group-title="Tamil Radio",Sharmitha FM
 https://cast6.asurahosting.com/proxy/sharmithafm/stream
 #EXTINF:-1 tvg-id="simbu-hits" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/simbu-hits.jpg" group-title="Film Hits & Melodies",Simbu Hits
 https://stream.zeno.fm/01p3nvuq538uv
 #EXTINF:-1 tvg-id="singampunari-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/singampunari-fm.jpg" group-title="Bhakti & Devotional",Singampunari FM
 https://stream.zeno.fm/imeknggtwattv
+#EXTINF:-1 tvg-id="siragugal-crs-fm-89-6" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/siragugal-crs-fm-89-6.jpg" group-title="Live FM & City Radio",Siragugal CRS FM 89.6
+http://117.241.19.61:88/broadwave.mp3
 #EXTINF:-1 tvg-id="siruthai-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/siruthai-fm.jpg" group-title="Tamil Radio",Siruthai FM
 https://eu3.fastcast4u.com/proxy/skajanee?mp=%2F
 #EXTINF:-1 tvg-id="sivan-isai-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/sivan-isai-fm.jpg" group-title="Bhakti & Devotional",Sivan Isai FM
@@ -981,6 +1181,10 @@ https://stream.zeno.fm/cxwcf2tgpm0uv
 https://stream.zeno.fm/gzn28dwq01zuv
 #EXTINF:-1 tvg-id="ss-devotional-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ss-devotional-radio.jpg" group-title="Bhakti & Devotional",SS Devotional Radio
 https://cast6.asurahosting.com/proxy/ssdevotional/stream
+#EXTINF:-1 tvg-id="ss-radio-chennai" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ss-radio-chennai.jpg" group-title="Live FM & City Radio",SS Radio Chennai
+https://stream.zeno.fm/xzinua4tlhduv
+#EXTINF:-1 tvg-id="ss-radio-madurai" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ss-radio-madurai.jpg" group-title="Live FM & City Radio",SS Radio Madurai
+https://stream.zeno.fm/3dact43wqg0uv
 #EXTINF:-1 tvg-id="ss-radio-natham" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ss-radio-natham.jpg" group-title="Live FM & City Radio",SS Radio Natham
 https://cast6.asurahosting.com/proxy/ssradio/stream
 #EXTINF:-1 tvg-id="ss-tamil-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ss-tamil-radio.jpg" group-title="Tamil Radio",SS Tamil Radio
@@ -1001,6 +1205,8 @@ https://stream.zeno.fm/g7sx7w7dmzzuv
 https://player.mslivestream.net/tamil/ac206e74d75b285755ee4924df87d951.sdp/index.m3u8
 #EXTINF:-1 tvg-id="sweety-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/sweety-fm.jpg" group-title="Tamil Radio",Sweety FM
 https://centova71.instainternet.com/proxy/sweetyfm?mp=%2Fstream2
+#EXTINF:-1 tvg-id="sydney-painthamizhar-vanoli" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/sydney-painthamizhar-vanoli.jpg" group-title="International & Online FM",Sydney Painthamizhar Vanoli
+https://servidor23-3.brlogic.com:7022/live
 #EXTINF:-1 tvg-id="tamil-a1-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamil-a1-radio.jpg" group-title="Tamil Radio",Tamil A1 Radio
 https://stream.zeno.fm/dsvagw8dc8zuv
 #EXTINF:-1 tvg-id="tamil-ai-voice" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamil-ai-voice.jpg" group-title="Tamil Radio",Tamil AI Voice
@@ -1017,14 +1223,24 @@ https://stream.zeno.fm/0x1cks0cup8uv
 https://stream.zeno.fm/nxggffwgtp8uv
 #EXTINF:-1 tvg-id="tamil-amuthu-thullisai-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamil-amuthu-thullisai-radio.jpg" group-title="Tamil Radio",Tamil Amuthu Thullisai Radio
 https://stream.zeno.fm/e6acrqrq2f8uv
+#EXTINF:-1 tvg-id="tamil-beat-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamil-beat-radio.jpg" group-title="Film Hits & Melodies",Tamil Beat Radio
+https://apipermission.southradios.net/play/tamilbeatradio
+#EXTINF:-1 tvg-id="tamil-christian-songs-radio-24x7" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamil-christian-songs-radio-24x7.jpg" group-title="Bhakti & Devotional",Tamil Christian Songs Radio 24x7
+https://centova71.instainternet.com/proxy/tamilchristian24x7?mp=%2Fstream
 #EXTINF:-1 tvg-id="tamil-comedy" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamil-comedy.jpg" group-title="News, TV & Talk",Tamil Comedy
 https://apipermission.southradios.net/play/tamilcomedyradio
 #EXTINF:-1 tvg-id="tamil-free-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamil-free-fm.jpg" group-title="Tamil Radio",Tamil Free FM
 https://stream.zeno.fm/xvzzb30u5x8uv
+#EXTINF:-1 tvg-id="tamil-ini-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamil-ini-fm.jpg" group-title="Tamil Radio",Tamil INI FM
+http://s9.voscast.com:8708/
 #EXTINF:-1 tvg-id="tamil-kadavul-murugan" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamil-kadavul-murugan.jpg" group-title="Bhakti & Devotional",Tamil Kadavul Murugan
 https://cast6.asurahosting.com/proxy/tkmradio/stream
 #EXTINF:-1 tvg-id="tamil-katerumbu-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamil-katerumbu-fm.jpg" group-title="Tamil Radio",Tamil Katerumbu FM
 https://tamilkaterumbufm-prabak78.radioca.st/stream
+#EXTINF:-1 tvg-id="tamil-lite-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamil-lite-radio.jpg" group-title="Film Hits & Melodies",Tamil Lite Radio
+https://psrlive3.listenon.in/talite
+#EXTINF:-1 tvg-id="tamil-melody-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamil-melody-radio.jpg" group-title="Film Hits & Melodies",Tamil Melody Radio
+https://apipermission.southradios.net/play/tamilmelodyradio
 #EXTINF:-1 tvg-id="tamil-radio-2" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamil-radio-2.jpg" group-title="Tamil Radio",Tamil Radio
 https://stream.zeno.fm/ncw879a2h8quv
 #EXTINF:-1 tvg-id="tamil-rocky-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamil-rocky-fm.jpg" group-title="Tamil Radio",Tamil Rocky FM
@@ -1035,14 +1251,24 @@ https://stream.zeno.fm/hs83thtaschvv
 https://tamilsurabifm-prabak78.radioca.st/stream
 #EXTINF:-1 tvg-id="tamil-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamil-radio.jpg" group-title="Tamil Radio",Tamil.radio
 https://stream.tamil.radio/live.mp3
+#EXTINF:-1 tvg-id="tamilan-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamilan-radio.jpg" group-title="Tamil Radio",Tamilan Radio
+https://stream.zeno.fm/r2emwsahq46uv
 #EXTINF:-1 tvg-id="tamilar-vanoli" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamilar-vanoli.jpg" group-title="Tamil Radio",Tamilar Vanoli
 https://stream.zeno.fm/fef5f0avy7zuv
 #EXTINF:-1 tvg-id="tamilaruvi-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamilaruvi-fm.jpg" group-title="International & Online FM",Tamilaruvi FM
 https://servidor18-4.brlogic.com:7740/live
+#EXTINF:-1 tvg-id="tamilsudar-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamilsudar-fm.jpg" group-title="Tamil Radio",TamilSudar FM
+https://stream.zeno.fm/yq839wq4p48uv
 #EXTINF:-1 tvg-id="tamilyazhilni-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamilyazhilni-fm.jpg" group-title="Tamil Radio",Tamilyazhilni FM
 https://stream.zeno.fm/18zentf49f0uv
 #EXTINF:-1 tvg-id="tamizen-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tamizen-radio.jpg" group-title="Tamil Radio",Tamizen Radio
 https://c34.radioboss.fm:18023/stream
+#EXTINF:-1 tvg-id="thaalam-fm-88-9" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/thaalam-fm-88-9.jpg" group-title="International & Online FM",Thaalam FM 88.9
+https://ec4.yesstreaming.net:1990/stream
+#EXTINF:-1 tvg-id="thadam-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/thadam-fm.jpg" group-title="International & Online FM",Thadam FM
+https://ec7.yesstreaming.net:1865/stream
+#EXTINF:-1 tvg-id="thala-thalapathy-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/thala-thalapathy-fm.jpg" group-title="Film Hits & Melodies",Thala Thalapathy FM
+http://74.91.125.187:8068/
 #EXTINF:-1 tvg-id="thamil-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/thamil-fm.jpg" group-title="Tamil Radio",Thamil FM
 https://stream.zeno.fm/kvbr7qnwey8uv
 #EXTINF:-1 tvg-id="thamizhan-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/thamizhan-fm.jpg" group-title="Tamil Radio",Thamizhan FM
@@ -1051,14 +1277,22 @@ https://stream.zeno.fm/0j4ampojcz9uv
 https://stream.zeno.fm/7us8bucomafvv
 #EXTINF:-1 tvg-id="the-leader-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/the-leader-fm.jpg" group-title="Tamil Radio",The Leader FM
 https://stream.zeno.fm/wg4b845c2wzuv
+#EXTINF:-1 tvg-id="theatre-marina-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/theatre-marina-fm.jpg" group-title="Film Hits & Melodies",Theatre Marina FM
+https://stream.zeno.fm/a3z8wh5kp2zuv
 #EXTINF:-1 tvg-id="thedal-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/thedal-fm.jpg" group-title="Tamil Radio",Thedal FM
 https://stream.zeno.fm/r0psth6htnhvv
+#EXTINF:-1 tvg-id="thedipaar-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/thedipaar-fm.jpg" group-title="Tamil Radio",Thedipaar FM
+https://stream.zeno.fm/yzq4w72tnc9uv
+#EXTINF:-1 tvg-id="theen-tamil-osai" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/theen-tamil-osai.jpg" group-title="Tamil Radio",Theen Tamil Osai
+http://centova71.instainternet.com:9100/stream
 #EXTINF:-1 tvg-id="then-tamil-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/then-tamil-radio.jpg" group-title="Tamil Radio",Then Tamil Radio
 https://usa9.fastcast4u.com/proxy/thentamilfm?mp=%2F
 #EXTINF:-1 tvg-id="thendralital-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/thendralital-fm.jpg" group-title="Tamil Radio",Thendralital FM
 https://stream.zeno.fm/bvvxa9tuef9uv
 #EXTINF:-1 tvg-id="theni-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/theni-fm.jpg" group-title="Live FM & City Radio",THENI FM
 https://server1.mahamediacast.com/proxy/thenifm/stream
+#EXTINF:-1 tvg-id="thennvai-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/thennvai-fm.jpg" group-title="Tamil Radio",Thennvai FM
+https://stream.zeno.fm/4b66ewrm21zuv
 #EXTINF:-1 tvg-id="theophony-tamil-christian-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/theophony-tamil-christian-radio.jpg" group-title="Bhakti & Devotional",Theophony Tamil Christian Radio
 https://stream.theophony.com/listen/theophony_tamil_radio/radio.aac
 #EXTINF:-1 tvg-id="thimiru-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/thimiru-fm.jpg" group-title="Tamil Radio",Thimiru FM
@@ -1077,6 +1311,14 @@ https://cast6.asurahosting.com/proxy/tmcfm/stream
 https://stream.zeno.fm/t4c8kx2r54zuv
 #EXTINF:-1 tvg-id="thoduvaanam-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/thoduvaanam-fm.jpg" group-title="Tamil Radio",Thoduvaanam FM
 https://thoduvaanamfm-prabak78.radioca.st/stream
+#EXTINF:-1 tvg-id="thowheed-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/thowheed-fm.jpg" group-title="Bhakti & Devotional",Thowheed FM
+https://stream.zeno.fm/1ke9f6hshm8uv
+#EXTINF:-1 tvg-id="three-kings-tamil-bible-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/three-kings-tamil-bible-radio.jpg" group-title="Bhakti & Devotional",Three Kings Tamil Bible Radio
+https://stream.zeno.fm/69wnuvdgzrhvv
+#EXTINF:-1 tvg-id="thunder-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/thunder-fm.jpg" group-title="Tamil Radio",Thunder FM
+https://stream.zeno.fm/ad4ns033v7zuv
+#EXTINF:-1 tvg-id="thuraiyur-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/thuraiyur-fm.jpg" group-title="Live FM & City Radio",Thuraiyur FM
+https://stream.zeno.fm/irqtfsjqmievv
 #EXTINF:-1 tvg-id="thuthi-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/thuthi-fm.jpg" group-title="Bhakti & Devotional",Thuthi FM
 https://streams.radio.co/s790fe269d/listen
 #EXTINF:-1 tvg-id="tiruppur-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/tiruppur-fm.jpg" group-title="Live FM & City Radio",Tiruppur FM
@@ -1097,6 +1339,8 @@ https://stream.zeno.fm/6fhdur9wn0hvv
 https://stream.zeno.fm/0z336oe9ivauv
 #EXTINF:-1 tvg-id="translation-of-the-quran-in-tamil" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/translation-of-the-quran-in-tamil.jpg" group-title="Bhakti & Devotional",Translation of the Quran in tamil
 https://serverkw.quran-uni.com:8008/
+#EXTINF:-1 tvg-id="trikaya-radio-z" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/trikaya-radio-z.jpg" group-title="Tamil Radio",Trikaya Radio Z
+https://stream.zeno.fm/sdygriu8qmxtv
 #EXTINF:-1 tvg-id="trt-tamil-oli" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/trt-tamil-oli.jpg" group-title="International & Online FM",TRT Tamil Oli
 https://radio13.pro-fhi.net:19236/stream.mp3
 #EXTINF:-1 tvg-id="ttr-tamil-thai-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ttr-tamil-thai-radio.jpg" group-title="Tamil Radio",TTR - Tamil Thai Radio
@@ -1111,6 +1355,8 @@ https://cast6.asurahosting.com/proxy/tuticorinradio/stream
 https://stream.zeno.fm/0sc0znf2zvovv
 #EXTINF:-1 tvg-id="ue-vaanoli" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ue-vaanoli.jpg" group-title="Tamil Radio",UE-Vaanoli
 https://stream.zeno.fm/ybgznze4hwzuv
+#EXTINF:-1 tvg-id="ungal-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/ungal-fm.jpg" group-title="Tamil Radio",Ungal FM
+https://stream.zeno.fm/mv1es67gh5zuv
 #EXTINF:-1 tvg-id="universal-health-radio-tamil" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/universal-health-radio-tamil.jpg" group-title="News, TV & Talk",Universal Health Radio (Tamil)
 https://radio.universalhealthradio.org/uhr-ta.mp3
 #EXTINF:-1 tvg-id="unnadham-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/unnadham-fm.jpg" group-title="Bhakti & Devotional",Unnadham FM
@@ -1119,6 +1365,8 @@ https://stream.zeno.fm/hqolcnblauqtv
 https://stream.zeno.fm/e1vn44f6sfeuv
 #EXTINF:-1 tvg-id="us-tamil-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/us-tamil-fm.jpg" group-title="International & Online FM",US Tamil FM
 https://streaming.radio.co/s0cfc93915/listen
+#EXTINF:-1 tvg-id="uthamiyae-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/uthamiyae-fm.jpg" group-title="Bhakti & Devotional",Uthamiyae FM
+https://stream.zeno.fm/m8x88upxem8uv
 #EXTINF:-1 tvg-id="uurkkuruvi-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/uurkkuruvi-fm.jpg" group-title="Tamil Radio",Uurkkuruvi FM
 https://stream.zeno.fm/3aa48uupzc9uv
 #EXTINF:-1 tvg-id="uyirosai-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/uyirosai-fm.jpg" group-title="Tamil Radio",Uyirosai FM
@@ -1135,6 +1383,8 @@ https://stream.vaanamfm.com/listen/vaanam_fm/radio.mp3
 http://192.95.39.65:25189/
 #EXTINF:-1 tvg-id="vaanisai-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/vaanisai-fm.jpg" group-title="Film Hits & Melodies",Vaanisai FM
 https://stream.zeno.fm/9qz2kwaknrhvv
+#EXTINF:-1 tvg-id="vaanmalar-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/vaanmalar-fm.jpg" group-title="Tamil Radio",Vaanmalar FM
+https://cast4.my-control-panel.com/proxy/vaanmalar2/stream
 #EXTINF:-1 tvg-id="vaanpura-vaanoli" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/vaanpura-vaanoli.jpg" group-title="Tamil Radio",Vaanpura Vaanoli
 http://49.12.129.103:7028/stream
 #EXTINF:-1 tvg-id="vadivelu-comedy-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/vadivelu-comedy-radio.jpg" group-title="News, TV & Talk",Vadivelu Comedy Radio
@@ -1151,6 +1401,8 @@ https://radio.pixelinmedia.com/vallamai
 https://streamlky.alsolnet.com/vanakkamaudio
 #EXTINF:-1 tvg-id="vanavasi-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/vanavasi-fm.jpg" group-title="Tamil Radio",Vanavasi FM
 https://stream.zeno.fm/90tz6xmnsuhvv
+#EXTINF:-1 tvg-id="vani-online-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/vani-online-radio.jpg" group-title="Tamil Radio",Vani Online Radio
+https://cast6.asurahosting.com/proxy/vaniradi/stream
 #EXTINF:-1 tvg-id="varnalai-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/varnalai-fm.jpg" group-title="Tamil Radio",Varnalai FM
 https://stream.zeno.fm/h0d3sdqz3mzuv
 #EXTINF:-1 tvg-id="veiyil-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/veiyil-fm.jpg" group-title="Tamil Radio",Veiyil FM
@@ -1167,18 +1419,26 @@ https://stream.zeno.fm/sfx7xfyc4u6tv
 http://s2.voscast.com:12136/
 #EXTINF:-1 tvg-id="vidiyal-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/vidiyal-fm.jpg" group-title="Tamil Radio",Vidiyal FM
 https://stream.zeno.fm/zad51v3f4zhvv
+#EXTINF:-1 tvg-id="vidyasagar-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/vidyasagar-radio.jpg" group-title="Film Hits & Melodies",Vidyasagar Radio
+https://psrlive3.listenon.in/vidyasa?station=vidyasagarradio
 #EXTINF:-1 tvg-id="vijay-fm-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/vijay-fm-radio.jpg" group-title="Tamil Radio",Vijay FM Radio
 https://vijayfm-prabak78.radioca.st/stream
 #EXTINF:-1 tvg-id="vilathikulam-thendral-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/vilathikulam-thendral-fm.jpg" group-title="Tamil Radio",Vilathikulam Thendral FM
 https://stream.zeno.fm/ubw5g9v6hrruv
+#EXTINF:-1 tvg-id="viralmozhiyar-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/viralmozhiyar-fm.jpg" group-title="Tamil Radio",Viralmozhiyar FM
+https://stream.zeno.fm/s2h9tmuw1a0uv
 #EXTINF:-1 tvg-id="virudhunagar-web-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/virudhunagar-web-radio.jpg" group-title="Live FM & City Radio",Virudhunagar Web Radio
 https://stream.zeno.fm/tqexarbk8k8uv
 #EXTINF:-1 tvg-id="vishalam" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/vishalam.jpg" group-title="Live FM & City Radio",Vishalam
 https://stream.zeno.fm/ey1d6sueiyyuv
 #EXTINF:-1 tvg-id="vishnu-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/vishnu-fm.jpg" group-title="Bhakti & Devotional",Vishnu FM
 https://cast6.asurahosting.com/proxy/vishnufm/stream
+#EXTINF:-1 tvg-id="vizhi-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/vizhi-fm.jpg" group-title="Film Hits & Melodies",Vizhi FM
+https://stream.zeno.fm/03za00n10qruv
 #EXTINF:-1 tvg-id="vsvp-tech-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/vsvp-tech-fm.jpg" group-title="Tamil Radio",VSVP Tech FM
 https://stream.zeno.fm/im3yjuljp56vv
+#EXTINF:-1 tvg-id="win-world-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/win-world-fm.jpg" group-title="Bhakti & Devotional",Win World FM
+https://stream.zeno.fm/520ux6awqfhvv
 #EXTINF:-1 tvg-id="wisdom-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/wisdom-radio.jpg" group-title="Tamil Radio",Wisdom Radio
 https://165.22.217.209/radio/8000/radio.mp3
 #EXTINF:-1 tvg-id="world-tamil-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/world-tamil-radio.jpg" group-title="Tamil Radio",World Tamil Radio
@@ -1187,6 +1447,8 @@ https://ec2.yesstreaming.net:2540/stream
 https://stream.zeno.fm/nxb2dpmmhm8uv
 #EXTINF:-1 tvg-id="yazh-news" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/yazh-news.jpg" group-title="News, TV & Talk",Yazh News
 https://stream.zeno.fm/zek2rcdrua0uv
+#EXTINF:-1 tvg-id="yugam-radio" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/yugam-radio.jpg" group-title="Film Hits & Melodies",Yugam Radio
+https://s6.yesstreaming.net:19012/stream
 #EXTINF:-1 tvg-id="yuwave-tamil-radio-online" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/yuwave-tamil-radio-online.jpg" group-title="Tamil Radio",Yuwave Tamil Radio Online
 http://janus.shoutca.st:8004/stream
 #EXTINF:-1 tvg-id="zevi-fm" tvg-logo="https://testmovda-svg.github.io/tamil-addon/logo/radio/zevi-fm.jpg" group-title="Tamil Radio",Zevi FM

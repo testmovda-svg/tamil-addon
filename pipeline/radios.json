@@ -1,7 +1,7 @@
 {
  "baseUrl": "https://testmovda-svg.github.io/tamil-addon",
- "generated": "2026-12-29",
- "count": 597,
+ "generated": "2026-12-30",
+ "count": 728,
  "categories": [
   {
    "id": "tamil_radio",
@@ -216,6 +216,26 @@
    ]
   },
   {
+   "slug": "3d-puradsi-fm",
+   "name": "3D Puradsi FM",
+   "url": "https://psrlive3.listenon.in/fmpuradsi?station=puradsifm",
+   "hls": false,
+   "content_type": "audio/aacp",
+   "icy_name": "Puradsifm",
+   "logo": "logo/radio/3d-puradsi-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Hits"
+   ]
+  },
+  {
    "slug": "89-4-fm-uae",
    "name": "89.4 FM UAE",
    "url": "https://centova.aarenworld.com/proxy/894tamilfm/stream",
@@ -334,6 +354,24 @@
    ]
   },
   {
+   "slug": "aaha-radio",
+   "name": "Aaha Radio",
+   "url": "https://s2.radio.co/s3801784f1/listen",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "AAHA RADIO",
+   "logo": "logo/radio/aaha-radio.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://onlineradiofm.in/assets/image/radio/180/aaha-radio.jpg",
+   "sources": [
+    "onlineradiofm"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "aahanal-vaanoli",
    "name": "Aahanal Vaanoli",
    "url": "https://stream.zeno.fm/hikr1i9rdlvtv",
@@ -384,6 +422,26 @@
    "sources": [
     "hdfmradio",
     "tamilradios"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
+  },
+  {
+   "slug": "aaruthal-fm",
+   "name": "Aaruthal FM",
+   "url": "https://centova71.instainternet.com/proxy/aaruthalfm?mp=%2Fstream",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Aaruthal fm",
+   "logo": "logo/radio/aaruthal-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "radiogarden"
    ],
    "categories": [
     "tamil_radio_devotional"
@@ -553,6 +611,26 @@
    "categories": [],
    "genres": [
     "Online FM"
+   ]
+  },
+  {
+   "slug": "ahlus-sunnah-tamil",
+   "name": "Ahlus Sunnah Tamil",
+   "url": "https://stream.zeno.fm/ph2n04r9k5zuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Ahlus Sunnah Tamil",
+   "logo": "logo/radio/ahlus-sunnah-tamil.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
    ]
   },
   {
@@ -888,6 +966,26 @@
    ]
   },
   {
+   "slug": "air-tamil-live-music-radio",
+   "name": "Air Tamil Live Music Radio",
+   "url": "https://stream.zeno.fm/g5m1en1u9vzuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Air Tamil Live Music Radio",
+   "logo": "logo/radio/air-tamil-live-music-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "air-tamil-radio",
    "name": "AIR Tamil Radio",
    "url": "https://radio.wavespb.com/live/d533f2af4f49bd6f/d533f2af4f49bd6f.m3u8",
@@ -1152,6 +1250,27 @@
    "genres": []
   },
   {
+   "slug": "alhilal-fm",
+   "name": "Alhilal FM",
+   "url": "https://stream.zeno.fm/afmgcr9eny8uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Alhilal Fm",
+   "logo": "logo/radio/alhilal-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/k_7A9Q6e8QBSegJLToW_LBSLcaM=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/cb621284-eb4f-4f7b-a1aa-84c5106b079e.png",
+   "sources": [
+    "attached_m3u",
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
+  },
+  {
    "slug": "am-rajah",
    "name": "AM Rajah",
    "url": "https://stream.zeno.fm/ngpkkb9y338uv",
@@ -1265,6 +1384,24 @@
    ]
   },
   {
+   "slug": "amma-radio",
+   "name": "Amma Radio",
+   "url": "https://stream.zeno.fm/frwgxxaecchvv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "AMMA RADIO",
+   "logo": "logo/radio/amma-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "amr-live",
    "name": "AMR Live",
    "url": "https://radio.amrlive.ca/listen/tamilfm/radio.mp3",
@@ -1352,6 +1489,27 @@
    ]
   },
   {
+   "slug": "anboli-fm",
+   "name": "Anboli FM",
+   "url": "http://tachyon.shoutca.st:8643/stream",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "AnboliFM",
+   "logo": "logo/radio/anboli-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/Z_KVrPtL7lWf3Xaj7_hpdW6CzN4=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/9b263eba-523c-488e-9561-b55ecde9028f.jpg",
+   "sources": [
+    "attached_m3u",
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_intl"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "anbu-fm",
    "name": "Anbu FM",
    "url": "https://stream.zeno.fm/c2p4f1np4bruv",
@@ -1389,6 +1547,26 @@
    ],
    "genres": [
     "Devotional"
+   ]
+  },
+  {
+   "slug": "anirudh-radio",
+   "name": "Anirudh Radio",
+   "url": "https://psrlive3.listenon.in/anirud",
+   "hls": false,
+   "content_type": "audio/aacp",
+   "icy_name": "Anirudhradio",
+   "logo": "logo/radio/anirudh-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Hits"
    ]
   },
   {
@@ -1442,6 +1620,28 @@
     "tamilradios"
    ],
    "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "anurata-fm",
+   "name": "Anurata FM",
+   "url": "https://stream.zeno.fm/ozta21if4wiuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Anurata Tamil Radio",
+   "logo": "logo/radio/anurata-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "isaiflow",
+    "isai-flow",
+    "radiobrowser"
+   ],
+   "categories": [
+    "tamil_radio_intl"
+   ],
    "genres": [
     "Online FM"
    ]
@@ -1953,6 +2153,24 @@
    "genres": []
   },
   {
+   "slug": "bathusha-radio",
+   "name": "Bathusha Radio",
+   "url": "http://eu10.fastcast4u.com:14550/stream",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Bathusha Radio",
+   "logo": "logo/radio/bathusha-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "batti-chilli",
    "name": "Batti Chilli",
    "url": "https://stream.zeno.fm/87fpepvvodzuv",
@@ -2303,6 +2521,26 @@
    ]
   },
   {
+   "slug": "christian-fm-radio",
+   "name": "Christian FM Radio",
+   "url": "https://centova71.instainternet.com/proxy/christianfm?mp=%2Fstream",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Christian FM",
+   "logo": "logo/radio/christian-fm-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "radiogarden"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
+  },
+  {
    "slug": "cinehint-fm",
    "name": "CineHint FM",
    "url": "https://stream.zeno.fm/mc25pb3rw38uv",
@@ -2470,6 +2708,63 @@
    "categories": [
     "tamil_radio_news"
    ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "comforter-radio",
+   "name": "Comforter Radio",
+   "url": "https://s4.radio.co/sd9738032b/listen",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Comforter Radio",
+   "logo": "logo/radio/comforter-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "radiogarden"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
+  },
+  {
+   "slug": "console-fm",
+   "name": "Console FM",
+   "url": "https://stream.zeno.fm/70vhq8mh8yzuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "ConsoleFM",
+   "logo": "logo/radio/console-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/UzrDtH01KwGNqvF1Ar0K6pMzGKw=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/c76c7efe-5f39-4840-8497-7da1f8c5c60b.jpg",
+   "sources": [
+    "attached_m3u",
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "cotwitt-fm",
+   "name": "Cotwitt FM",
+   "url": "https://stream.zeno.fm/353sr8gfay8uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Cotwitt FM",
+   "logo": "logo/radio/cotwitt-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
    "genres": [
     "Online FM"
    ]
@@ -2645,6 +2940,25 @@
    "genres": []
   },
   {
+   "slug": "dappa-radio",
+   "name": "Dappa Radio",
+   "url": "https://stream.zeno.fm/3edyxbyvywzuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "DappaRadio",
+   "logo": "logo/radio/dappa-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u",
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "darlu-fm",
    "name": "Darlu FM",
    "url": "https://stream.zeno.fm/99crf92q07zuv",
@@ -2755,6 +3069,25 @@
    ],
    "categories": [],
    "genres": []
+  },
+  {
+   "slug": "dhuruvan-fm",
+   "name": "Dhuruvan FM",
+   "url": "https://stream.zeno.fm/0f6xfygp01zuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Dhuruvan Fm",
+   "logo": "logo/radio/dhuruvan-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/U_IfGA7p4Fh7QmdCOV4XdHdgPnU=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/8d009a9d-6d5b-4e83-99c5-6397eea69c5f.jpg",
+   "sources": [
+    "attached_m3u",
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
   },
   {
    "slug": "dindigul-radio",
@@ -2934,6 +3267,26 @@
    ]
   },
   {
+   "slug": "eelam5-radio",
+   "name": "Eelam5 Radio",
+   "url": "https://stream.zeno.fm/eaf6cuvcm3xtv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "The Eelam5 Radio",
+   "logo": "logo/radio/eelam5-radio.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/lzxNPfaxDUHRzXNwDO8x_1bYJGQ=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/a7f8cd62-44f7-46b0-be11-6d19a4e3d0d1.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_intl"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "eelaosai-fm",
    "name": "Eelaosai FM",
    "url": "https://stream.zeno.fm/aa01sq3p068uv",
@@ -2975,6 +3328,24 @@
    ]
   },
   {
+   "slug": "electron-fm",
+   "name": "Electron FM",
+   "url": "https://stream.zeno.fm/mu2sb5xhrc9uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "ELECTRON",
+   "logo": "logo/radio/electron-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "empty-satti-fm",
    "name": "Empty Satti FM",
    "url": "https://stream.zeno.fm/c268x7m1qzzuv",
@@ -2988,6 +3359,66 @@
     "tamilradios"
    ],
    "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "en-isai-tamil-fm",
+   "name": "En Isai Tamil FM",
+   "url": "https://stream.zeno.fm/qa0egnhd6a0uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Yogic FM Radio",
+   "logo": "logo/radio/en-isai-tamil-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "endrum-kannadasan",
+   "name": "Endrum Kannadasan",
+   "url": "https://stream.zeno.fm/hzhxzhznxmzuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Endrum Kannadasan",
+   "logo": "logo/radio/endrum-kannadasan.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Hits"
+   ]
+  },
+  {
+   "slug": "erode-7-radio-tamil",
+   "name": "Erode 7 Radio Tamil",
+   "url": "https://stream.zeno.fm/fbununkduuhvv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Erode 7 radio-Tamil",
+   "logo": "logo/radio/erode-7-radio-tamil.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_fm"
+   ],
    "genres": [
     "Online FM"
    ]
@@ -3009,6 +3440,27 @@
     "tamil_radio_fm"
    ],
    "genres": []
+  },
+  {
+   "slug": "eswarapattar-radio",
+   "name": "Eswarapattar Radio",
+   "url": "https://stream.zeno.fm/zcwxqkspxs8uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "ESWARAPATTAR",
+   "logo": "logo/radio/eswarapattar-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u",
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
   },
   {
    "slug": "etm-tamil-radio",
@@ -3067,6 +3519,45 @@
    ],
    "genres": [
     "Online FM"
+   ]
+  },
+  {
+   "slug": "fm-dpi-24x7-radio",
+   "name": "FM DPI 24x7 Radio",
+   "url": "https://stream.zeno.fm/e4eat0q2sk8uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "FM DPI 24x7 Radio",
+   "logo": "logo/radio/fm-dpi-24x7-radio.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/ZlYcVrdup4FoK5idsu3XZi9p5Zo=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/4ee17ccf-8ec1-4241-a9b6-0826a75e8e34.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "fmc-tamil-ministries-sermons",
+   "name": "FMC Tamil Ministries Sermons",
+   "url": "https://stream.zeno.fm/avmgrdfzb5zuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "FMC-TamilMinistries_Sermons, Singapore",
+   "logo": "logo/radio/fmc-tamil-ministries-sermons.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_devotional",
+    "tamil_radio_intl"
+   ],
+   "genres": [
+    "Devotional"
    ]
   },
   {
@@ -3175,6 +3666,44 @@
    ]
   },
   {
+   "slug": "global-fm-92-3",
+   "name": "Global FM 92.3",
+   "url": "https://centova71.instainternet.com/proxy/globalfm?mp=%2Fstream",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Global FM",
+   "logo": "logo/radio/global-fm-92-3.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "radiogarden"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
+  },
+  {
+   "slug": "global-tamizha-fm",
+   "name": "Global Tamizha FM",
+   "url": "https://stream.zeno.fm/yepfwngfvnttv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Global Tamizha FM",
+   "logo": "logo/radio/global-tamizha-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "god-s-blessing-tamil-radio",
    "name": "God's Blessing Tamil Radio",
    "url": "https://free.rcast.net/9776",
@@ -3230,6 +3759,42 @@
    "categories": [],
    "genres": [
     "Online FM"
+   ]
+  },
+  {
+   "slug": "good-times",
+   "name": "Good Times",
+   "url": "https://stream.zeno.fm/bongpdl8iustv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Good times",
+   "logo": "logo/radio/good-times.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/DCid3JS27d5azqewVEWXlUhCNa0=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/84f76db8-1d2f-4e29-a179-afda91d34049.png",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "goundamani-senthil-radio",
+   "name": "Goundamani Senthil Radio",
+   "url": "https://apipermission.southradios.net/play/goundamanisenthilradio",
+   "hls": false,
+   "content_type": "audio/aacp",
+   "icy_name": "Goundamanisenthilradio",
+   "logo": "logo/radio/goundamani-senthil-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [],
+   "genres": [
+    "Comedy"
    ]
   },
   {
@@ -3435,6 +4000,24 @@
    ]
   },
   {
+   "slug": "hi-tamil-fm",
+   "name": "Hi Tamil FM",
+   "url": "https://stream.zeno.fm/frlippzbyotuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Hi Tamil FM",
+   "logo": "logo/radio/hi-tamil-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/CoT7Da5-H21Wbmc1maJbocrfqQE=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/e9bebf2d-b4ce-4566-b11c-6d39b3c08566.png",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "hi-tamizha",
    "name": "Hi Tamizha",
    "url": "https://hitamizhafm-prabak78.radioca.st/stream",
@@ -3464,6 +4047,42 @@
    "logo_source": "https://dev.tamilradios.com/api/files/594d601a-abfa-454a-8007-1945faf9cc39.png",
    "sources": [
     "tamilradios"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "hr-tamil-live",
+   "name": "HR Tamil Live",
+   "url": "https://stream.zeno.fm/mwhkpdpezchvv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "HR TAMIL LIVE",
+   "logo": "logo/radio/hr-tamil-live.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/a_d0rL4TN5bz0uJhRWP9RHiXuR8=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/e5c93ca4-011d-4dba-9553-24e8bad59d89.png",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "hrs-fm",
+   "name": "HRS FM",
+   "url": "https://stream.zeno.fm/wzy8b5q7938uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "HRS FM",
+   "logo": "logo/radio/hrs-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/9Y1NJen822ihDXa2Vc-fJuyWvhU=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/95631304-8322-410b-960a-a2586c494090.png",
+   "sources": [
+    "tamilradios-new"
    ],
    "categories": [],
    "genres": [
@@ -3532,6 +4151,24 @@
    ]
   },
   {
+   "slug": "ilakkiyam-pesuvom",
+   "name": "Ilakkiyam Pesuvom",
+   "url": "https://stream.zeno.fm/evqb3q6hz41uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Ilakkiyam_pesuvom",
+   "logo": "logo/radio/ilakkiyam-pesuvom.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/GJsK3f_eZB2Su1L4y_zgstwydj0=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/ca90e5eb-8a34-4ad9-a891-1fa9a90e8af1.png",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "ilamai-fm",
    "name": "Ilamai FM",
    "url": "https://stream.zeno.fm/0e1hpuh2t9duv",
@@ -3547,6 +4184,26 @@
    "categories": [],
    "genres": [
     "Online FM"
+   ]
+  },
+  {
+   "slug": "ilayamaan-radio",
+   "name": "Ilayamaan Radio",
+   "url": "https://psrlive3.listenon.in/ilayam?station=ilayamaanradio",
+   "hls": false,
+   "content_type": "audio/aacp",
+   "icy_name": "Ilayamaanradio",
+   "logo": "logo/radio/ilayamaan-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Hits"
    ]
   },
   {
@@ -3588,6 +4245,46 @@
    "genres": [
     "Hits",
     "Live"
+   ]
+  },
+  {
+   "slug": "ilayaraja-lite-radio",
+   "name": "Ilayaraja Lite Radio",
+   "url": "https://psrlive3.listenon.in/irlite",
+   "hls": false,
+   "content_type": "audio/aacp",
+   "icy_name": "Ilayarajalite",
+   "logo": "logo/radio/ilayaraja-lite-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Hits"
+   ]
+  },
+  {
+   "slug": "ilayaraja-super-beats",
+   "name": "Ilayaraja Super Beats",
+   "url": "https://psrlive3.listenon.in/irbeat",
+   "hls": false,
+   "content_type": "audio/aacp",
+   "icy_name": "Ilayarajasuperbeatradio",
+   "logo": "logo/radio/ilayaraja-super-beats.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Hits"
    ]
   },
   {
@@ -3991,6 +4688,46 @@
    "genres": []
   },
   {
+   "slug": "iskcon-nagercoil-radio",
+   "name": "ISKCON Nagercoil Radio",
+   "url": "https://iskconnagercoil.com/webdio",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "ISKCON Nagercoil Radio",
+   "logo": "logo/radio/iskcon-nagercoil-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "radiogarden"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
+  },
+  {
+   "slug": "islam-tamil-radio",
+   "name": "Islam Tamil Radio",
+   "url": "https://a13.asurahosting.com/listen/islamtamil.com/radio.mp3",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "ISLAMTAMIL.COM",
+   "logo": "logo/radio/islam-tamil-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "radiogarden"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
+  },
+  {
    "slug": "islamic-radio",
    "name": "Islamic Radio",
    "url": "https://cast6.asurahosting.com/proxy/islamicradio/stream",
@@ -4012,6 +4749,24 @@
    ]
   },
   {
+   "slug": "itr-tamil",
+   "name": "ITR Tamil",
+   "url": "https://radio5.pro-fhi.net/flux-hgtidrcv/stream",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "My Station name",
+   "logo": "logo/radio/itr-tamil.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "itstdfw-tamil-radio",
    "name": "ITSTDFW Tamil RADIO",
    "url": "https://stream.zeno.fm/qszruulzc0qvv",
@@ -4027,6 +4782,24 @@
    "categories": [
     "tamil_radio_intl"
    ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "ivmedia-fm",
+   "name": "IVMedia FM",
+   "url": "https://stream.zeno.fm/7fq2f0upp2zuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "IVMedia FM",
+   "logo": "logo/radio/ivmedia-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
    "genres": [
     "Online FM"
    ]
@@ -4104,6 +4877,26 @@
    ],
    "categories": [
     "tamil_radio_top",
+    "tamil_radio_intl"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "jaffnazone-fm",
+   "name": "JaffnaZone FM",
+   "url": "https://halo.streamerr.co/listen/jztamilfm/radio.mp3",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "JZTamilFM - /radio.mp3",
+   "logo": "logo/radio/jaffnazone-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "radiogarden"
+   ],
+   "categories": [
     "tamil_radio_intl"
    ],
    "genres": [
@@ -4358,6 +5151,26 @@
    "genres": []
   },
   {
+   "slug": "jungle-fm",
+   "name": "Jungle FM",
+   "url": "https://stream.zeno.fm/mmm3k07t01zuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "JungleFm",
+   "logo": "logo/radio/jungle-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "k-j-yesudas-radio",
    "name": "K.J.Yesudas Radio",
    "url": "https://stream.zeno.fm/trtwuyqdmrgtv",
@@ -4372,6 +5185,64 @@
    ],
    "categories": [
     "tamil_radio_top",
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Hits"
+   ]
+  },
+  {
+   "slug": "kaadhal-fm",
+   "name": "Kaadhal FM",
+   "url": "https://stream.zeno.fm/sc3uzmkd0xhvv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Kaadhal Fm",
+   "logo": "logo/radio/kaadhal-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/XzDzTRnto0V5aGGZ2U74FQqjcp0=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/e99de7b2-6b32-4626-b335-bc551707c281.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "kaathoram-live",
+   "name": "Kaathoram Live",
+   "url": "https://c30.radioboss.fm:18560/stream",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Kaathoram Live",
+   "logo": "logo/radio/kaathoram-live.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "kadhal-radio",
+   "name": "Kadhal Radio",
+   "url": "https://apipermission.southradios.net/play/kadhalradio",
+   "hls": false,
+   "content_type": "audio/aacp",
+   "icy_name": "Kadhalradio",
+   "logo": "logo/radio/kadhal-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
     "tamil_radio_film"
    ],
    "genres": [
@@ -4454,6 +5325,26 @@
    ]
   },
   {
+   "slug": "kanal-music",
+   "name": "Kanal Music",
+   "url": "https://stream.zeno.fm/yy5bpv2vk2zuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "KANAL MUSIC",
+   "logo": "logo/radio/kanal-music.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/ja_QPZklR9Gccf7_iZuHTJ1SnuI=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/7d4d46ab-1cd8-4cac-a31c-96aef213813b.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "kandhakapookkal-radio",
    "name": "Kandhakapookkal Radio",
    "url": "https://stream.zeno.fm/050irbonp6auv",
@@ -4529,6 +5420,25 @@
     "tamil_radio_top",
     "tamil_radio_film"
    ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "kavin-fm",
+   "name": "Kavin FM",
+   "url": "https://stream.zeno.fm/28pezsqn5a0uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "KAVIN FM",
+   "logo": "logo/radio/kavin-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/cSZZkf6-VZZFxY12iONgez4SKPk=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/ab638d1c-c7bd-49d7-b900-be45f56f21f8.jpg",
+   "sources": [
+    "attached_m3u",
+    "tamilradios-new"
+   ],
+   "categories": [],
    "genres": [
     "Online FM"
    ]
@@ -4770,6 +5680,27 @@
    "genres": []
   },
   {
+   "slug": "kovai-thendral",
+   "name": "Kovai Thendral",
+   "url": "https://stream.zeno.fm/gqs4qui6aq8vv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Loveguru",
+   "logo": "logo/radio/kovai-thendral.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u",
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_fm"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "krishna-fm",
    "name": "Krishna FM",
    "url": "https://stream.zeno.fm/gdpufetpuy8uv",
@@ -4996,6 +5927,24 @@
    ]
   },
   {
+   "slug": "lakshaya-fm",
+   "name": "Lakshaya FM",
+   "url": "https://stream.zeno.fm/wza0qdtd2wzuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "??????",
+   "logo": "logo/radio/lakshaya-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "lankasri-fm",
    "name": "Lankasri fm",
    "url": "http://media2.lankasri.fm/",
@@ -5138,6 +6087,26 @@
    ]
   },
   {
+   "slug": "luminous-radio-tamil",
+   "name": "Luminous Radio Tamil",
+   "url": "https://patmos.cdnstream.com/proxy/luminousradiotamil?mp=%2Fstream",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Stream Name",
+   "logo": "logo/radio/luminous-radio-tamil.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "radiogarden"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
+  },
+  {
    "slug": "madhafm",
    "name": "MadhaFM",
    "url": "https://madhafm.out.airtime.pro:8000/madhafm_a",
@@ -5268,6 +6237,42 @@
     "tamil_radio_fm"
    ],
    "genres": []
+  },
+  {
+   "slug": "maha-fm",
+   "name": "Maha FM",
+   "url": "https://server1.mahamediacast.com/proxy/mahafm/stream",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "mahafm",
+   "logo": "logo/radio/maha-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://onlineradiofm.in/assets/image/radio/180/mahafm.png",
+   "sources": [
+    "onlineradiofm"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "maippanin-kural-tamil-radio",
+   "name": "Maippanin Kural Tamil Radio",
+   "url": "https://stream.zeno.fm/y4tx3zpx34zuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Maippanin Kural Tamil Radio",
+   "logo": "logo/radio/maippanin-kural-tamil-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
   },
   {
    "slug": "makkal-thilagam-mgr",
@@ -5514,6 +6519,24 @@
    ]
   },
   {
+   "slug": "mayuram-fm",
+   "name": "Mayuram FM",
+   "url": "https://stream.zeno.fm/5qejgthnmdquv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "MayuramFm",
+   "logo": "logo/radio/mayuram-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/Me1JYkUg43hdKDQFrYpb3jbgRWE=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/ac045306-d19b-4d43-883f-a5329f0b6c1d.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "mazhai-fm",
    "name": "Mazhai FM",
    "url": "https://stream.zeno.fm/yu4c9ms3h2zuv",
@@ -5544,6 +6567,24 @@
    "logo_source": "https://dev.tamilradios.com/api/files/f1b85cd1-5e04-4c39-80cb-1eb2acadc49e.jpg",
    "sources": [
     "tamilradios"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "mazhamegham-radio",
+   "name": "Mazhamegham Radio",
+   "url": "https://stream.zeno.fm/0fknp2guty8uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "MAZHAMEGHAM RADIO",
+   "logo": "logo/radio/mazhamegham-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
    ],
    "categories": [],
    "genres": [
@@ -5817,6 +6858,27 @@
    ]
   },
   {
+   "slug": "mmi-catholic-media",
+   "name": "MMI Catholic Media",
+   "url": "https://165.22.217.209:8010/radio.mp3",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "MMI Catholic Radio",
+   "logo": "logo/radio/mmi-catholic-media.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "isaiflow",
+    "isai-flow"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
+  },
+  {
    "slug": "mmk-radio-tamil",
    "name": "MMK Radio - Tamil",
    "url": "https://stream.zeno.fm/cxt9m581c48uv",
@@ -6026,6 +7088,24 @@
    ]
   },
   {
+   "slug": "mullai-tamil-fm",
+   "name": "Mullai Tamil FM",
+   "url": "https://stream.zeno.fm/dw36ea4n208uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Mullaitamil fm",
+   "logo": "logo/radio/mullai-tamil-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/GQP7BEYdDt3pIBd-koqOKzN5RJg=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/6aa00e78-87aa-45e7-b7bf-58eb43966395.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "murugan-fm",
    "name": "Murugan FM",
    "url": "https://stream.zeno.fm/wc7p0yct5yzuv",
@@ -6042,6 +7122,44 @@
     "tamil_radio_devotional"
    ],
    "genres": []
+  },
+  {
+   "slug": "mvkm-sivagiri",
+   "name": "MVKM Sivagiri",
+   "url": "https://stream.zeno.fm/6y2c2ewnva0uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "MVKM SIVAGIRI",
+   "logo": "logo/radio/mvkm-sivagiri.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/MR1xkaubj4J2fun6udx-uGaO2TA=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/a3ee1af5-25ab-476c-acc2-835cb4ee905a.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "my-choice-radio",
+   "name": "My Choice Radio",
+   "url": "https://stream.zeno.fm/qwtez3rx5puuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "My Choice Radio",
+   "logo": "logo/radio/my-choice-radio.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/LLQ3SZlykFaf5SF_IL-bucGKfEM=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/c4412c08-2aee-464d-8de5-9bcfad69937a.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
   },
   {
    "slug": "na-muthukumar-hits",
@@ -6230,6 +7348,24 @@
     "tamil_radio_fm"
    ],
    "genres": []
+  },
+  {
+   "slug": "nammal-mudiyum-fm",
+   "name": "Nammal Mudiyum FM",
+   "url": "https://stream.zeno.fm/3772da9syhhvv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Nammal Mudiyum FM",
+   "logo": "logo/radio/nammal-mudiyum-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/OR23NFLbAI7liVVdidG2y5CBpyM=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/7bba6a7c-a327-4550-b157-0271ae51d34a.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
   },
   {
    "slug": "nammathamizhfm",
@@ -6422,6 +7558,26 @@
    ]
   },
   {
+   "slug": "newsnow-tamil-radio",
+   "name": "Newsnow Tamil Radio",
+   "url": "https://stream.zeno.fm/ru5c8qobcvduv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Newsnow Tamil Radio",
+   "logo": "logo/radio/newsnow-tamil-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_news"
+   ],
+   "genres": [
+    "News"
+   ]
+  },
+  {
    "slug": "next-gen-fm",
    "name": "Next Gen FM",
    "url": "https://stream.zeno.fm/mzssn7apefhvv",
@@ -6433,6 +7589,24 @@
    "logo_source": "https://dev.tamilradios.com/api/files/9f8667d5-8aa7-4a7f-940d-904425d751a5.jpg",
    "sources": [
     "tamilradios"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "nikalvumedai-fm",
+   "name": "Nikalvumedai FM",
+   "url": "https://stream.zeno.fm/3ktt3e8dazzuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Nikalvumedai",
+   "logo": "logo/radio/nikalvumedai-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "tamilradios-new"
    ],
    "categories": [],
    "genres": [
@@ -6474,6 +7648,63 @@
    ],
    "categories": [],
    "genres": []
+  },
+  {
+   "slug": "nilavai-fm",
+   "name": "Nilavai FM",
+   "url": "https://stream.zeno.fm/wxyq2rfdd2zuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "NilavaiFM",
+   "logo": "logo/radio/nilavai-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/1Q4aBcLUAoXXyVMV7zRp5VsZuvw=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/d4d77b7b-8b62-4eb4-b577-a60c23eac943.jpg",
+   "sources": [
+    "attached_m3u",
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "nilgiris-radio",
+   "name": "Nilgiris Radio",
+   "url": "https://stream.zeno.fm/85f15d8m738uv",
+   "hls": false,
+   "content_type": "audio/aac",
+   "icy_name": "Nilgiris Radio",
+   "logo": "logo/radio/nilgiris-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "nisath-fm",
+   "name": "Nisath FM",
+   "url": "https://stream.zeno.fm/r3hx9m1kcd0uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Nisath FM",
+   "logo": "logo/radio/nisath-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/GFVTgvju7fyOwfsZ--jkC1O7DA4=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/de608875-26a5-43e1-968b-0ac243143aad.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
   },
   {
    "slug": "nj-sunrise-radio",
@@ -6518,6 +7749,24 @@
    ]
   },
   {
+   "slug": "nothing-fm",
+   "name": "Nothing FM",
+   "url": "https://stream.zeno.fm/vqyxvv6hzaouv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Nothing",
+   "logo": "logo/radio/nothing-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/sDTRt521lJ1VTEWb73VQxGwtPmA=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/a5a5ea10-ee2e-4af1-94b3-92309afc259b.png",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "noyyal-fm-covai",
    "name": "Noyyal FM Covai",
    "url": "http://perseverance.shoutca.st:8482/",
@@ -6553,6 +7802,26 @@
    ],
    "genres": [
     "Hits"
+   ]
+  },
+  {
+   "slug": "nsv-radio-fm",
+   "name": "NSV Radio FM",
+   "url": "https://stream.zeno.fm/uvdwvdeltiiuv",
+   "hls": false,
+   "content_type": "audio/aac",
+   "icy_name": "NSV RADIO FM",
+   "logo": "logo/radio/nsv-radio-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/xB8WbRWvyoQDsmClu0nlGy0ZBoc=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/82a04336-4b18-4ed6-b833-2cd8b886088a.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
    ]
   },
   {
@@ -6690,6 +7959,24 @@
    ]
   },
   {
+   "slug": "oli-web-vanoli",
+   "name": "OLI Web Vanoli",
+   "url": "https://stream.zeno.fm/bt75frva2k0uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "TamilFM",
+   "logo": "logo/radio/oli-web-vanoli.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "om-radio",
    "name": "OM Radio",
    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/OMRADIO_S01AAC_SC",
@@ -6752,6 +8039,24 @@
    ]
   },
   {
+   "slug": "oosai-fm",
+   "name": "Oosai FM",
+   "url": "https://stream.zeno.fm/d3a7fkycbxhvv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "oosai fm",
+   "logo": "logo/radio/oosai-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/DAru1OUdhmH86L8Q39vIx06-7kg=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/28ae27ed-65a7-43b9-8668-3cf8d4b9ee35.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "osai-fm",
    "name": "Osai FM",
    "url": "https://stream.rcs.revma.com/0bprm5vbv4uvv",
@@ -6807,6 +8112,84 @@
    ],
    "categories": [
     "tamil_radio_top"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "pakka-fm",
+   "name": "Pakka FM",
+   "url": "https://stream.zeno.fm/ef4p4hkfkg0uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Pakka FM",
+   "logo": "logo/radio/pakka-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/H20NSOZklAL4EbbzflzekUyDTIQ=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/bc77f446-7781-405e-b4e9-cbeaf94af436.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "palaiya-paadal-radio",
+   "name": "Palaiya Paadal Radio",
+   "url": "https://apipermission.southradios.net/play/palaiyapaadalradio",
+   "hls": false,
+   "content_type": "audio/aacp",
+   "icy_name": "Palaiyapaadalradio",
+   "logo": "logo/radio/palaiya-paadal-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Hits"
+   ]
+  },
+  {
+   "slug": "parani-gee-radio-ch1",
+   "name": "Parani Gee Radio CH1",
+   "url": "https://stream.zeno.fm/18wvhnvmd18uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Parani Gee Radio CH1 - 40s to 80s from Sri Lanka",
+   "logo": "logo/radio/parani-gee-radio-ch1.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_intl"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "parani-gee-radio-ch2",
+   "name": "Parani Gee Radio CH2",
+   "url": "https://stream.zeno.fm/a5eyvy7bf18uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Parani Gee Radio CH2- 40s to 80s from Sri Lanka",
+   "logo": "logo/radio/parani-gee-radio-ch2.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_intl"
    ],
    "genres": [
     "Online FM"
@@ -6907,6 +8290,26 @@
    ]
   },
   {
+   "slug": "pj-radio",
+   "name": "PJ Radio",
+   "url": "https://stream.zeno.fm/g8r09n9pnchvv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "PJradio",
+   "logo": "logo/radio/pj-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
+  },
+  {
    "slug": "pm-media-online-radio",
    "name": "PM Media Online Radio",
    "url": "https://stream.zeno.fm/7z1hcxwzcg0uv",
@@ -6988,6 +8391,46 @@
    "genres": []
   },
   {
+   "slug": "pottuvil-fm",
+   "name": "Pottuvil FM",
+   "url": "https://stream.zeno.fm/bnq2q7pn1wzuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "POTTUVIL FM",
+   "logo": "logo/radio/pottuvil-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/BQCK2HdvdiHHjUzRCGYgyq_Vb-s=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/8b0d3e7d-84c1-42f8-948d-502b2b9b7584.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_intl"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "pottuvil-today",
+   "name": "Pottuvil Today",
+   "url": "https://stream.zeno.fm/t4repqqzxwzuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Pottuvil Today",
+   "logo": "logo/radio/pottuvil-today.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_intl"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "pozhil-fm",
    "name": "Pozhil FM",
    "url": "https://stream.zeno.fm/ssnf4ya44d0uv",
@@ -7002,6 +8445,26 @@
    ],
    "categories": [],
    "genres": []
+  },
+  {
+   "slug": "pudhugai-fm-91-2",
+   "name": "Pudhugai FM 91.2",
+   "url": "https://cast3.asurahosting.com/proxy/pudhugai/stream",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "PUDHUGAIFM91.2",
+   "logo": "logo/radio/pudhugai-fm-91-2.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_fm"
+   ],
+   "genres": [
+    "Online FM"
+   ]
   },
   {
    "slug": "pulikalinkural-hd-fm",
@@ -7096,6 +8559,46 @@
    "genres": []
   },
   {
+   "slug": "puthu-paadal-radio",
+   "name": "Puthu Paadal Radio",
+   "url": "https://psrlive3.listenon.in/newh",
+   "hls": false,
+   "content_type": "audio/aacp",
+   "icy_name": "Puthupaadalradio",
+   "logo": "logo/radio/puthu-paadal-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Hits"
+   ]
+  },
+  {
+   "slug": "qfm-95-3-tamil",
+   "name": "QFM 95.3 Tamil",
+   "url": "https://stream.qfmradio.qa/qfm953",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "no name",
+   "logo": "logo/radio/qfm-95-3-tamil.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://onlineradiofm.in/assets/image/radio/180/q-fm-tamil.jpg",
+   "sources": [
+    "onlineradiofm"
+   ],
+   "categories": [
+    "tamil_radio_intl"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "raaga-fm",
    "name": "Raaga FM",
    "url": "https://stream.rcs.revma.com/1ut6qwtbv4uvv",
@@ -7137,6 +8640,42 @@
    "genres": []
   },
   {
+   "slug": "radio-asia-tamil",
+   "name": "Radio Asia Tamil",
+   "url": "https://stream.zeno.fm/vmta0cev5mzuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Radio Asia Tamil",
+   "logo": "logo/radio/radio-asia-tamil.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/p_gGEGraLX-AWUo1hcunLcC3W2k=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/b0d8f4ef-d6da-478b-babe-2e5f8a610e59.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "radio-b3",
+   "name": "Radio B3",
+   "url": "https://stream.zeno.fm/rfg9e5mxdzzuv",
+   "hls": false,
+   "content_type": "audio/aac",
+   "icy_name": "Radio B3",
+   "logo": "logo/radio/radio-b3.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/OOjSwh_QV0wu9O8OXLH9P_6M3UY=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/352836f0-78ce-4846-9ff7-a129756d96c8.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "radio-beat-love",
    "name": "Radio Beat Love",
    "url": "https://listen.openstream.co/5770/audio",
@@ -7173,6 +8712,46 @@
     "tamil_radio_top",
     "tamil_radio_film"
    ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "radio-beat-tamil-fm",
+   "name": "Radio Beat Tamil FM",
+   "url": "https://listen.openstream.co/3372/audio",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Radio Beat",
+   "logo": "logo/radio/radio-beat-tamil-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://onlineradiofm.in/assets/image/radio/180/beatradio.jpg",
+   "sources": [
+    "attached_m3u",
+    "onlineradiofm",
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "radio-blacksheep",
+   "name": "Radio Blacksheep",
+   "url": "https://stream.zeno.fm/v0zd6xmpgkovv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Radio Blacksheep",
+   "logo": "logo/radio/radio-blacksheep.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/W9sJkgq9ud9864-C2X_W8u7I3OQ=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/26e3dc0a-43df-40ff-bad8-58acf612277a.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
    "genres": [
     "Online FM"
    ]
@@ -7229,6 +8808,24 @@
    "genres": []
   },
   {
+   "slug": "radio-infinity",
+   "name": "Radio Infinity",
+   "url": "https://stream.zeno.fm/7884hkrndg8uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "RADIO INFINITY",
+   "logo": "logo/radio/radio-infinity.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/vJ6K4rO1t-CA0u0yR7myiPhxMmA=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/11c8e390-c54e-4e57-a673-68f0ef4342f9.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "radio-jk",
    "name": "Radio JK",
    "url": "https://stream.zeno.fm/s6ngkh2t5yzuv",
@@ -7260,6 +8857,25 @@
     "radiobrowser",
     "tamilradios",
     "tunein"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "radio-karan-tamil",
+   "name": "Radio Karan Tamil",
+   "url": "https://stream.zeno.fm/xx7qtd1z1zouv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Radio KaRaN Tamil",
+   "logo": "logo/radio/radio-karan-tamil.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/LbfKaEDQbeac-84LrcxJTx4m1-w=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/cb86ccae-042a-4897-8a7b-18cc2d70b1be.jpg",
+   "sources": [
+    "attached_m3u",
+    "tamilradios-new"
    ],
    "categories": [],
    "genres": [
@@ -7456,6 +9072,44 @@
    ]
   },
   {
+   "slug": "radio-thamilesai",
+   "name": "Radio Thamilesai",
+   "url": "https://a4.asurahosting.com:7720/radio.mp3",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "radio.mp3",
+   "logo": "logo/radio/radio-thamilesai.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://onlineradiofm.in/assets/image/radio/180/thamilesai.jpg",
+   "sources": [
+    "onlineradiofm"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "radio-thowheed-ntf",
+   "name": "Radio Thowheed NTF",
+   "url": "https://stream.zeno.fm/zr4sevmcdchvv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Radio Thowheed NTF",
+   "logo": "logo/radio/radio-thowheed-ntf.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
+  },
+  {
    "slug": "radio-vaanam",
    "name": "Radio Vaanam",
    "url": "https://fra-ranger01.dedicateware.com:8008/stream",
@@ -7619,6 +9273,24 @@
    ]
   },
   {
+   "slug": "ramnad-sonthapanthankal",
+   "name": "Ramnad Sonthapanthankal",
+   "url": "https://stream.zeno.fm/6nwdybwknkhvv",
+   "hls": false,
+   "content_type": "audio/aac",
+   "icy_name": "Ramnad sonthapanthankal",
+   "logo": "logo/radio/ramnad-sonthapanthankal.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [],
+   "genres": [
+    "Folk"
+   ]
+  },
+  {
    "slug": "ranipet-city-fm",
    "name": "Ranipet City FM",
    "url": "https://stream.zeno.fm/nrxwgegfjhnvv",
@@ -7633,6 +9305,26 @@
    ],
    "categories": [
     "tamil_radio_fm"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "rasa-fm-tamil",
+   "name": "Rasa FM Tamil",
+   "url": "https://sonic01.instainternet.com/8084/stream",
+   "hls": false,
+   "content_type": "audio/aacp",
+   "icy_name": "AutoDJ Stream",
+   "logo": "logo/radio/rasa-fm-tamil.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://onlineradiofm.in/assets/image/radio/180/rasafm.png",
+   "sources": [
+    "onlineradiofm"
+   ],
+   "categories": [
+    "tamil_radio_film"
    ],
    "genres": [
     "Online FM"
@@ -7654,6 +9346,26 @@
    "categories": [],
    "genres": [
     "Online FM"
+   ]
+  },
+  {
+   "slug": "ravanaa4u-fm",
+   "name": "Ravanaa4u FM",
+   "url": "https://stream.zeno.fm/2p9z9t5b408uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "RAVANAA4U FM",
+   "logo": "logo/radio/ravanaa4u-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/uX4yN2UG01O_mfJ0_2JWyAysJuE=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/526ccf13-cce6-418c-9441-c610d837908d.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
    ]
   },
   {
@@ -7690,6 +9402,25 @@
    "logo_source": "https://dev.tamilradios.com/api/files/59157045-b228-44bc-a699-35039dadde3b.png",
    "sources": [
     "tamilradios"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "rizcha-tamil-fm",
+   "name": "Rizcha Tamil FM",
+   "url": "https://stream.zeno.fm/wyvapbgiovxvv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "RizChA Tamil FM",
+   "logo": "logo/radio/rizcha-tamil-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/na7nlOYVwNc87JD9ziSH_rgCvis=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/ef24881f-51b4-42ae-926f-7f656fa31f67.jpg",
+   "sources": [
+    "attached_m3u",
+    "tamilradios-new"
    ],
    "categories": [],
    "genres": [
@@ -7736,6 +9467,26 @@
    ]
   },
   {
+   "slug": "rocker-radio-tamil-2k",
+   "name": "Rocker Radio Tamil 2K",
+   "url": "https://stream.zeno.fm/18fpk54rxhhvv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Rocker Radio Tamil 2K",
+   "logo": "logo/radio/rocker-radio-tamil-2k.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "rocker-radio-tamil-gold",
    "name": "Rocker Radio Tamil Gold",
    "url": "https://stream.zeno.fm/vqsk7v2kunhvv",
@@ -7767,6 +9518,26 @@
    "logo_source": "",
    "sources": [
     "tamilradios"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "rocker-radio-tamil-gold-90s",
+   "name": "Rocker Radio Tamil Gold 90s",
+   "url": "https://stream.zeno.fm/9dqp8hbrcphvv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Rocker Radio Tamil Gold 90s",
+   "logo": "logo/radio/rocker-radio-tamil-gold-90s.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
    ],
    "categories": [
     "tamil_radio_film"
@@ -8041,6 +9812,65 @@
    ]
   },
   {
+   "slug": "sannithi-radio",
+   "name": "Sannithi Radio",
+   "url": "https://c44.radioboss.fm:8144/stream",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "RadioBOSS Stream",
+   "logo": "logo/radio/sannithi-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "radiogarden"
+   ],
+   "categories": [
+    "tamil_radio_intl"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "sanvi-fm",
+   "name": "Sanvi FM",
+   "url": "https://stream.zeno.fm/d0y1bcgan48uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "SanviFM",
+   "logo": "logo/radio/sanvi-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/HzdVTAc_cH1e5IOgS3NhJkA4rs4=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/f160de65-382d-4e4c-97b7-2c2f07f54772.png",
+   "sources": [
+    "attached_m3u",
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "saranagathi",
+   "name": "Saranagathi",
+   "url": "https://stream.zeno.fm/hfe3d9f93c9uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Saranagathi",
+   "logo": "logo/radio/saranagathi.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
+  },
+  {
    "slug": "saranam-ayyappa-fm",
    "name": "Saranam Ayyappa FM",
    "url": "https://cast6.asurahosting.com/proxy/saranamayyappa/stream",
@@ -8092,6 +9922,24 @@
    "logo_source": "https://dev.tamilradios.com/api/files/29bea005-cea4-4c66-956f-63f3baa617de.jpg",
    "sources": [
     "tamilradios"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "saudhi-tamil-fm",
+   "name": "Saudhi Tamil FM",
+   "url": "https://stream.zeno.fm/154ahr4rts0tv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Saudhi Tamil FM",
+   "logo": "logo/radio/saudhi-tamil-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/-fPjCCqHJSiobqmHRKQMKq0clPk=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/ae0f23d6-dfe8-4083-a00e-b3f6d1063a1f.jpg",
+   "sources": [
+    "tamilradios-new"
    ],
    "categories": [],
    "genres": [
@@ -8284,6 +10132,66 @@
    ]
   },
   {
+   "slug": "shalom-beats-tamil-radio",
+   "name": "Shalom Beats Tamil Radio",
+   "url": "http://rd.shalombeatsradio.com:6090/stream",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "sbradio",
+   "logo": "logo/radio/shalom-beats-tamil-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
+  },
+  {
+   "slug": "shalom-fm",
+   "name": "Shalom FM",
+   "url": "https://stream.zeno.fm/n05wczyf7f0uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "FM Shalom",
+   "logo": "logo/radio/shalom-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
+  },
+  {
+   "slug": "shalom-radio-tamil",
+   "name": "Shalom Radio Tamil",
+   "url": "https://stream.zeno.fm/0n4z0ta4v7zuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Shalom Radio Tamil",
+   "logo": "logo/radio/shalom-radio-tamil.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
+  },
+  {
    "slug": "sharmitha-fm",
    "name": "Sharmitha FM",
    "url": "https://cast6.asurahosting.com/proxy/sharmithafm/stream",
@@ -8337,6 +10245,26 @@
    ],
    "genres": [
     "Devotional"
+   ]
+  },
+  {
+   "slug": "siragugal-crs-fm-89-6",
+   "name": "Siragugal CRS FM 89.6",
+   "url": "http://117.241.19.61:88/broadwave.mp3",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "",
+   "logo": "logo/radio/siragugal-crs-fm-89-6.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "radiogarden"
+   ],
+   "categories": [
+    "tamil_radio_fm"
+   ],
+   "genres": [
+    "Live"
    ]
   },
   {
@@ -8826,6 +10754,46 @@
    ]
   },
   {
+   "slug": "ss-radio-chennai",
+   "name": "SS Radio Chennai",
+   "url": "https://stream.zeno.fm/xzinua4tlhduv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Vijay Hits",
+   "logo": "logo/radio/ss-radio-chennai.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_fm"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "ss-radio-madurai",
+   "name": "SS Radio Madurai",
+   "url": "https://stream.zeno.fm/3dact43wqg0uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Kamal Hits",
+   "logo": "logo/radio/ss-radio-madurai.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://onlineradiofm.in/assets/image/radio/180/Madurai.png",
+   "sources": [
+    "onlineradiofm"
+   ],
+   "categories": [
+    "tamil_radio_fm"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "ss-radio-natham",
    "name": "SS Radio Natham",
    "url": "https://cast6.asurahosting.com/proxy/ssradio/stream",
@@ -9042,6 +11010,26 @@
    ],
    "categories": [
     "tamil_radio_top",
+    "tamil_radio_intl"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "sydney-painthamizhar-vanoli",
+   "name": "Sydney Painthamizhar Vanoli",
+   "url": "https://servidor23-3.brlogic.com:7022/live",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "RadioCaster Stream",
+   "logo": "logo/radio/sydney-painthamizhar-vanoli.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
     "tamil_radio_intl"
    ],
    "genres": [
@@ -9390,6 +11378,26 @@
    ]
   },
   {
+   "slug": "tamil-beat-radio",
+   "name": "Tamil Beat Radio",
+   "url": "https://apipermission.southradios.net/play/tamilbeatradio",
+   "hls": false,
+   "content_type": "audio/aacp",
+   "icy_name": "Tamilbeatradio",
+   "logo": "logo/radio/tamil-beat-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Hits"
+   ]
+  },
+  {
    "slug": "tamil-catholic-radio",
    "name": "Tamil Catholic Radio",
    "url": "https://listen.radioking.com/radio/224683/stream/268186",
@@ -9427,6 +11435,26 @@
     "tamil_radio_devotional"
    ],
    "genres": []
+  },
+  {
+   "slug": "tamil-christian-songs-radio-24x7",
+   "name": "Tamil Christian Songs Radio 24x7",
+   "url": "https://centova71.instainternet.com/proxy/tamilchristian24x7?mp=%2Fstream",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Tamil Christian Songs 24x7",
+   "logo": "logo/radio/tamil-christian-songs-radio-24x7.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "radiogarden"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
   },
   {
    "slug": "tamil-comedy",
@@ -9504,6 +11532,24 @@
    ]
   },
   {
+   "slug": "tamil-ini-fm",
+   "name": "Tamil INI FM",
+   "url": "http://s9.voscast.com:8708/",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Voscast-Shoutcast-TuneIn",
+   "logo": "logo/radio/tamil-ini-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "tamil-kadavul-murugan",
    "name": "Tamil Kadavul Murugan",
    "url": "https://cast6.asurahosting.com/proxy/tkmradio/stream",
@@ -9565,6 +11611,26 @@
    ]
   },
   {
+   "slug": "tamil-lite-radio",
+   "name": "Tamil Lite Radio",
+   "url": "https://psrlive3.listenon.in/talite",
+   "hls": false,
+   "content_type": "audio/aacp",
+   "icy_name": "Tamilliteradio",
+   "logo": "logo/radio/tamil-lite-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Hits"
+   ]
+  },
+  {
    "slug": "tamil-mellisai-fm",
    "name": "Tamil Mellisai FM",
    "url": "https://stream.zeno.fm/e9hsbbbey4zuv",
@@ -9584,6 +11650,26 @@
    ],
    "genres": [
     "Online FM"
+   ]
+  },
+  {
+   "slug": "tamil-melody-radio",
+   "name": "Tamil Melody Radio",
+   "url": "https://apipermission.southradios.net/play/tamilmelodyradio",
+   "hls": false,
+   "content_type": "audio/aacp",
+   "icy_name": "Tamilmelodyradio",
+   "logo": "logo/radio/tamil-melody-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Hits"
    ]
   },
   {
@@ -9859,6 +11945,24 @@
    ]
   },
   {
+   "slug": "tamilan-radio",
+   "name": "Tamilan Radio",
+   "url": "https://stream.zeno.fm/r2emwsahq46uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "TamilanRadio",
+   "logo": "logo/radio/tamilan-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "tamilar-vanoli",
    "name": "Tamilar Vanoli",
    "url": "https://stream.zeno.fm/fef5f0avy7zuv",
@@ -9899,6 +12003,24 @@
    ]
   },
   {
+   "slug": "tamilsudar-fm",
+   "name": "TamilSudar FM",
+   "url": "https://stream.zeno.fm/yq839wq4p48uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "TAMILSUDAR  FM",
+   "logo": "logo/radio/tamilsudar-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "tamilyazhilni-fm",
    "name": "Tamilyazhilni FM",
    "url": "https://stream.zeno.fm/18zentf49f0uv",
@@ -9932,6 +12054,71 @@
     "tamilradios"
    ],
    "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "thaalam-fm-88-9",
+   "name": "Thaalam FM 88.9",
+   "url": "https://ec4.yesstreaming.net:1990/stream",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Thaalam FM",
+   "logo": "logo/radio/thaalam-fm-88-9.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://onlineradiofm.in/assets/image/radio/180/thaalam-fm.jpg",
+   "sources": [
+    "attached_m3u",
+    "onlineradiofm",
+    "isaiflow",
+    "isai-flow",
+    "radiobrowser",
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_intl"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "thadam-fm",
+   "name": "Thadam FM",
+   "url": "https://ec7.yesstreaming.net:1865/stream",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "THADAM FM",
+   "logo": "logo/radio/thadam-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "radiogarden"
+   ],
+   "categories": [
+    "tamil_radio_intl"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "thala-thalapathy-fm",
+   "name": "Thala Thalapathy FM",
+   "url": "http://74.91.125.187:8068/",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "AlienWare",
+   "logo": "logo/radio/thala-thalapathy-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
    "genres": [
     "Online FM"
    ]
@@ -10089,6 +12276,26 @@
    ]
   },
   {
+   "slug": "theatre-marina-fm",
+   "name": "Theatre Marina FM",
+   "url": "https://stream.zeno.fm/a3z8wh5kp2zuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "TheatreMarina",
+   "logo": "logo/radio/theatre-marina-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "thedal-fm",
    "name": "Thedal FM",
    "url": "https://stream.zeno.fm/r0psth6htnhvv",
@@ -10103,6 +12310,42 @@
    ],
    "categories": [],
    "genres": []
+  },
+  {
+   "slug": "thedipaar-fm",
+   "name": "Thedipaar FM",
+   "url": "https://stream.zeno.fm/yzq4w72tnc9uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Thedipaar FM",
+   "logo": "logo/radio/thedipaar-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/Q9wmsB9pSnEBQXIa2dGHQ05Oaq8=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/2216d516-5bbf-4678-a378-262ac2e5f96e.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "theen-tamil-osai",
+   "name": "Theen Tamil Osai",
+   "url": "http://centova71.instainternet.com:9100/stream",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Thean Tamil Osai",
+   "logo": "logo/radio/theen-tamil-osai.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
   },
   {
    "slug": "then-tamil-radio",
@@ -10239,6 +12482,24 @@
     "tamil_radio_fm"
    ],
    "genres": []
+  },
+  {
+   "slug": "thennvai-fm",
+   "name": "Thennvai FM",
+   "url": "https://stream.zeno.fm/4b66ewrm21zuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "THENNAVAI",
+   "logo": "logo/radio/thennvai-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
   },
   {
    "slug": "thenral-world-radio",
@@ -10426,6 +12687,84 @@
    ],
    "categories": [],
    "genres": []
+  },
+  {
+   "slug": "thowheed-fm",
+   "name": "Thowheed FM",
+   "url": "https://stream.zeno.fm/1ke9f6hshm8uv",
+   "hls": false,
+   "content_type": "audio/aac",
+   "icy_name": "thowheed fm",
+   "logo": "logo/radio/thowheed-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
+  },
+  {
+   "slug": "three-kings-tamil-bible-radio",
+   "name": "Three Kings Tamil Bible Radio",
+   "url": "https://stream.zeno.fm/69wnuvdgzrhvv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Three Kings Tamil Bible Radio",
+   "logo": "logo/radio/three-kings-tamil-bible-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
+   ]
+  },
+  {
+   "slug": "thunder-fm",
+   "name": "Thunder FM",
+   "url": "https://stream.zeno.fm/ad4ns033v7zuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "thunderfm",
+   "logo": "logo/radio/thunder-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/WEkuVCckBToUhaOJxBOjYu-XXoY=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/d29f9a7f-d3b9-45c5-83fd-ff750823c67e.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "thuraiyur-fm",
+   "name": "Thuraiyur FM",
+   "url": "https://stream.zeno.fm/irqtfsjqmievv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Thuraiyur Fm",
+   "logo": "logo/radio/thuraiyur-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/5fY8fk6sHYhY-gg44wGlM-niEpE=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/ae3d7aeb-8352-4a8c-8380-51e1dd11a1d1.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_fm"
+   ],
+   "genres": [
+    "Online FM"
+   ]
   },
   {
    "slug": "thuthi-fm",
@@ -10641,6 +12980,25 @@
    "genres": []
   },
   {
+   "slug": "trikaya-radio-z",
+   "name": "Trikaya Radio Z",
+   "url": "https://stream.zeno.fm/sdygriu8qmxtv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Trikaya Radio Z",
+   "logo": "logo/radio/trikaya-radio-z.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/QfrCL_l1tzPg8rjVMG25HavIIi8=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/0b349b12-3be5-4435-adf3-8347f57604eb.jpg",
+   "sources": [
+    "attached_m3u",
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "trt-tamil-oli",
    "name": "TRT Tamil Oli",
    "url": "https://radio13.pro-fhi.net:19236/stream.mp3",
@@ -10805,6 +13163,24 @@
    ]
   },
   {
+   "slug": "ungal-fm",
+   "name": "Ungal FM",
+   "url": "https://stream.zeno.fm/mv1es67gh5zuv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Ungal FM",
+   "logo": "logo/radio/ungal-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "universal-health-radio-tamil",
    "name": "Universal Health Radio (Tamil)",
    "url": "https://radio.universalhealthradio.org/uhr-ta.mp3",
@@ -10881,6 +13257,26 @@
    ],
    "genres": [
     "Online FM"
+   ]
+  },
+  {
+   "slug": "uthamiyae-fm",
+   "name": "Uthamiyae FM",
+   "url": "https://stream.zeno.fm/m8x88upxem8uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Uthamiyae FM",
+   "logo": "logo/radio/uthamiyae-fm.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://dev.tamilradios.com/img/-kHIAapxXrbkZKFiriyzqfe5img=/600x600/smart/filters:format(webp):quality(75)/http://nginx/api/files/bb762062-4e9e-4eda-889e-11c75ee82465.jpg",
+   "sources": [
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
    ]
   },
   {
@@ -11022,6 +13418,24 @@
    "categories": [
     "tamil_radio_film"
    ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "vaanmalar-fm",
+   "name": "Vaanmalar FM",
+   "url": "https://cast4.my-control-panel.com/proxy/vaanmalar2/stream",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "vaanmalar2",
+   "logo": "logo/radio/vaanmalar-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "radiogarden"
+   ],
+   "categories": [],
    "genres": [
     "Online FM"
    ]
@@ -11270,6 +13684,24 @@
    "genres": []
   },
   {
+   "slug": "vani-online-radio",
+   "name": "Vani Online Radio",
+   "url": "https://cast6.asurahosting.com/proxy/vaniradi/stream",
+   "hls": false,
+   "content_type": "audio/aacp",
+   "icy_name": "vaniradio Stream",
+   "logo": "logo/radio/vani-online-radio.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://onlineradiofm.in/assets/image/radio/180/vani radio logo.jpg",
+   "sources": [
+    "onlineradiofm"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "varnalai-fm",
    "name": "Varnalai FM",
    "url": "https://stream.zeno.fm/h0d3sdqz3mzuv",
@@ -11458,6 +13890,26 @@
    ]
   },
   {
+   "slug": "vidyasagar-radio",
+   "name": "Vidyasagar Radio",
+   "url": "https://psrlive3.listenon.in/vidyasa?station=vidyasagarradio",
+   "hls": false,
+   "content_type": "audio/aacp",
+   "icy_name": "Vidyasagarradio",
+   "logo": "logo/radio/vidyasagar-radio.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Hits"
+   ]
+  },
+  {
    "slug": "vijay-fm-radio",
    "name": "Vijay FM Radio",
    "url": "https://vijayfm-prabak78.radioca.st/stream",
@@ -11488,6 +13940,24 @@
    "logo_source": "",
    "sources": [
     "tamilradios"
+   ],
+   "categories": [],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
+   "slug": "viralmozhiyar-fm",
+   "name": "Viralmozhiyar FM",
+   "url": "https://stream.zeno.fm/s2h9tmuw1a0uv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Viralmozhiyar Fm",
+   "logo": "logo/radio/viralmozhiyar-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "tamilradios-new"
    ],
    "categories": [],
    "genres": [
@@ -11554,6 +14024,27 @@
    ]
   },
   {
+   "slug": "vizhi-fm",
+   "name": "Vizhi FM",
+   "url": "https://stream.zeno.fm/03za00n10qruv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "vizhi fm 1",
+   "logo": "logo/radio/vizhi-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u",
+    "radiogarden"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Online FM"
+   ]
+  },
+  {
    "slug": "vsvp-tech-fm",
    "name": "VSVP Tech FM",
    "url": "https://stream.zeno.fm/im3yjuljp56vv",
@@ -11570,6 +14061,27 @@
    "categories": [],
    "genres": [
     "Online FM"
+   ]
+  },
+  {
+   "slug": "win-world-fm",
+   "name": "Win World FM",
+   "url": "https://stream.zeno.fm/520ux6awqfhvv",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "WIN WORLD FM",
+   "logo": "logo/radio/win-world-fm.jpg",
+   "logo_placeholder": true,
+   "logo_source": "",
+   "sources": [
+    "attached_m3u",
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_devotional"
+   ],
+   "genres": [
+    "Devotional"
    ]
   },
   {
@@ -11672,6 +14184,29 @@
    ],
    "genres": [
     "Live"
+   ]
+  },
+  {
+   "slug": "yugam-radio",
+   "name": "Yugam Radio",
+   "url": "https://s6.yesstreaming.net:19012/stream",
+   "hls": false,
+   "content_type": "audio/mpeg",
+   "icy_name": "Yugam Live!",
+   "logo": "logo/radio/yugam-radio.jpg",
+   "logo_placeholder": false,
+   "logo_source": "https://liveradios.in/wp-content/uploads/yugamradio.jpg",
+   "sources": [
+    "isaiflow",
+    "isai-flow",
+    "radiobrowser",
+    "tamilradios-new"
+   ],
+   "categories": [
+    "tamil_radio_film"
+   ],
+   "genres": [
+    "Online FM"
    ]
   },
   {
